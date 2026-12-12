@@ -648,3 +648,25 @@ img[src*="ppcv"], .x-portrait img, .profile-image img {
     .navbar > .container { max-width: 100%; }
     .navbar-brand { font-size: 0.98rem !important; }
 }
+
+/* Page CV : les deux CV côte à côte, boutons Télécharger / Ouvrir sur une seule ligne */
+.x-cvs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
+.x-cvs > .x-card { display: flex; flex-direction: column; min-width: 0; }
+.x-cvs > .x-card .x-pdf { margin-top: auto; }
+.x-cvs > .x-card .x-row { margin-bottom: 24px; }
+.x-cta.x-row { flex-wrap: nowrap; }
+.x-cta.x-row .btn { flex: 1 1 0 !important; min-width: 0; white-space: nowrap; padding: 0.7rem 0.6rem !important; font-size: clamp(0.72rem, 1.5vw, 0.95rem) !important; text-align: center; }
+.x-cta.x-row .btn i { margin-right: 4px; }
+.x-cta.x-row3 { flex-wrap: nowrap; justify-content: center; }
+.x-cta.x-row3 .btn { flex: 0 1 auto !important; white-space: nowrap; padding: 0.8rem 1.1rem !important; font-size: clamp(0.72rem, 1.6vw, 1rem) !important; }
+@media (max-width: 640px) {
+    .x-cvs { gap: 10px; }
+    .x-cvs > .x-card { padding: 14px; }
+    .x-cvs > .x-card h3 { font-size: 1.05rem !important; }
+    .x-cvs > .x-card p, .x-cvs > .x-card .x-list li { font-size: 0.8rem; }
+    .x-cvs > .x-card .x-tag { font-size: 0.62rem; padding: 3px 7px; }
+    .x-cta.x-row { gap: 6px; }
+    .x-cta.x-row .btn { padding: 0.55rem 0.3rem !important; }
+    .x-cta.x-row3 { gap: 6px; }
+    .x-cta.x-row3 .btn { padding: 0.6rem 0.55rem !important; }
+}
