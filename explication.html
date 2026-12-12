@@ -514,7 +514,7 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="cours.css?v=20261212c">
+    <link rel="stylesheet" href="cours.css?v=clair1">
 </head>
 <body>
     <!-- Progress Indicator -->
@@ -608,20 +608,20 @@
 
                 <h4>Les problèmes du site existant :</h4>
                 <ul>
-                    <li>❌ Pages HTML statiques difficiles à maintenir</li>
-                    <li>❌ Pas de système de gestion de contenu</li>
-                    <li>❌ Pas d'espace administrateur</li>
-                    <li>❌ Duplication de code (header/footer sur chaque page)</li>
-                    <li>❌ Déploiement manuel</li>
+                    <li>Pages HTML statiques difficiles à maintenir</li>
+                    <li>Pas de système de gestion de contenu</li>
+                    <li>Pas d'espace administrateur</li>
+                    <li>Duplication de code (header/footer sur chaque page)</li>
+                    <li>Déploiement manuel</li>
                 </ul>
 
                 <h4>Notre solution :</h4>
                 <ul>
-                    <li>✅ Migration vers Laravel (framework PHP moderne)</li>
-                    <li>✅ Dashboard administrateur complet</li>
-                    <li>✅ Système d'authentification sécurisé</li>
-                    <li>✅ Gestion des actualités et fichiers</li>
-                    <li>✅ Containerisation Docker</li>
+                    <li>Migration vers Laravel (framework PHP moderne)</li>
+                    <li>Dashboard administrateur complet</li>
+                    <li>Système d'authentification sécurisé</li>
+                    <li>Gestion des actualités et fichiers</li>
+                    <li>Containerisation Docker</li>
                 </ul>
             </div>
 
@@ -684,7 +684,7 @@
             <div class="section">
                 <h3><i class="fas fa-file-code"></i> Avant/Après : Une page HTML</h3>
                 
-                <h4>❌ AVANT (HTML statique) :</h4>
+                <h4> AVANT (HTML statique) :</h4>
                 <div class="code-block">
                     <div class="code-header">
                         <span class="file-icon"><i class="fab fa-html5"></i> iris.html</span>
@@ -718,7 +718,7 @@
 &lt;/html&gt;</code></pre>
                 </div>
 
-                <h4>✅ APRÈS (Laravel Blade) :</h4>
+                <h4> APRÈS (Laravel Blade) :</h4>
                 <div class="code-block">
                     <div class="code-header">
                         <span class="file-icon"><i class="fab fa-laravel"></i> resources/views/iris.blade.php</span>
@@ -1216,7 +1216,7 @@ class AuthController extends Controller
         
         // 3. Vérifier si l'utilisateur existe ET si le mot de passe est correct
         if ($admin && Hash::check($request->password, $admin->password)) {
-            // ✅ Connexion réussie !
+            //  Connexion réussie !
             
             // Stocker l'ID admin dans la session
             session(['admin_id' => $admin->id]);
@@ -1228,7 +1228,7 @@ class AuthController extends Controller
                              ->with('success', 'Bienvenue !');
         }
         
-        // ❌ Échec de connexion
+        //  Échec de connexion
         return back()->withErrors(['login' => 'Identifiants incorrects']);
     }
     
@@ -1326,12 +1326,12 @@ class AdminAuth
     {
         // Vérifier si l'admin est connecté (session existe)
         if (!session('admin_id')) {
-            // ❌ Pas connecté → Redirection vers login
+            //  Pas connecté → Redirection vers login
             return redirect()->route('admin.login')
                              ->with('error', 'Veuillez vous connecter');
         }
         
-        // ✅ Connecté → Laisser passer la requête
+        //  Connecté → Laisser passer la requête
         return $next($request);
     }
 }</code></pre>
@@ -1402,7 +1402,7 @@ class AdminAuth
 │   └─────────────────────────────────────────────────────────────────────┘   │
 │                                                                              │
 │   ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐            │
-│   │  📰 ACTUALITÉS  │  │  📁 FICHIERS    │  │  👤 ADMINS      │            │
+│   │   ACTUALITÉS  │  │   FICHIERS    │  │   ADMINS      │            │
 │   │                 │  │                 │  │                 │            │
 │   │ - Créer         │  │ - Upload        │  │ - Créer admin   │            │
 │   │ - Modifier      │  │ - Renommer      │  │ - Changer MDP   │            │
@@ -1802,7 +1802,7 @@ public function destroy(News $news)
   Hash stocké: "$2y$12$0ZdDyzOzDnvgBDJBhzGPuOgRNCMBAMWQr/keo0vPH9j0Q1T.jiG3C"
   
   
-  ⚠️ IMPORTANT:
+   IMPORTANT:
   - Le hash est IRRÉVERSIBLE (on ne peut pas retrouver "admin123")
   - Chaque hash est UNIQUE (même mot de passe = hash différent)
   - Hash::check() compare sans révéler le mot de passe original
@@ -1813,13 +1813,13 @@ public function destroy(News $news)
                     <div class="code-header">
                         <span class="file-icon"><i class="fab fa-laravel"></i> Création d'un admin avec mot de passe haché</span>
                     </div>
-                    <pre><code class="language-php">// ❌ JAMAIS ça !
+                    <pre><code class="language-php">//  JAMAIS ça !
 AdminUser::create([
     'username' => 'admin',
     'password' => 'admin123'  // En clair = DANGER !
 ]);
 
-// ✅ Toujours hasher !
+//  Toujours hasher !
 AdminUser::create([
     'username' => 'admin',
     'password' => bcrypt('admin123')  // Haché = Sécurisé !
@@ -1896,7 +1896,7 @@ class AdminSessionTimeout
      &lt;form action="ton-site.com/admin/delete/5" method="POST"&gt;
        &lt;input type="submit"&gt;
      &lt;/form&gt;
-  4. ❌ L'actualité #5 est supprimée !
+  4.  L'actualité #5 est supprimée !
   
   
   Avec protection CSRF (@csrf):
@@ -1904,7 +1904,7 @@ class AdminSessionTimeout
   1. Chaque formulaire a un token unique
   2. Laravel vérifie ce token à chaque requête POST
   3. Le site malveillant ne connaît pas le token
-  4. ✅ La requête est rejetée !
+  4.  La requête est rejetée !
 </pre>
                 </div>
             </div>
@@ -1939,7 +1939,7 @@ class AdminSessionTimeout
 │                      SANS DOCKER vs AVEC DOCKER                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 
-  SANS DOCKER (galère) 😩                    AVEC DOCKER (tranquille) 😎
+  SANS DOCKER (galère)                     AVEC DOCKER (tranquille) 
   
   ┌──────────────────────┐                   ┌──────────────────────┐
   │    PC Développeur    │                   │    PC Développeur    │
@@ -1947,7 +1947,7 @@ class AdminSessionTimeout
   │ - Installer PHP 8.3  │                   │ - Installer Docker   │
   │ - Installer MySQL    │                   │ - docker-compose up  │
   │ - Installer Apache   │                   │                      │
-  │ - Configurer tout... │                   │ ✅ C'est prêt !      │
+  │ - Configurer tout... │                   │  C'est prêt !      │
   │ - "Ça marche pas"    │                   │                      │
   └──────────────────────┘                   └──────────────────────┘
   
@@ -1957,7 +1957,7 @@ class AdminSessionTimeout
   │ - Réinstaller tout   │                   │ - Installer Docker   │
   │ - "Version PHP diff" │                   │ - docker-compose up  │
   │ - "Config différente"│                   │                      │
-  │ - ❌ Ça marche pas ! │                   │ ✅ Même comportement │
+  │ -  Ça marche pas ! │                   │  Même comportement │
   └──────────────────────┘                   └──────────────────────┘
 </pre>
                 </div>

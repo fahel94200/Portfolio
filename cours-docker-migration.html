@@ -561,7 +561,7 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="cours.css?v=20261212c">
+    <link rel="stylesheet" href="cours.css?v=clair1">
 </head>
 <body>
     <!-- Progress Indicator -->
@@ -642,19 +642,19 @@
                     <div class="comparison-card bad">
                         <h5><i class="fas fa-times-circle"></i> Sans Docker</h5>
                         <ul>
-                            <li>❌ "Ça marche sur mon PC mais pas chez toi"</li>
-                            <li>❌ Installer PHP, MySQL, Apache manuellement</li>
-                            <li>❌ Configurer tout un par un</li>
-                            <li>❌ Versions différentes = bugs</li>
+                            <li>"Ça marche sur mon PC mais pas chez toi"</li>
+                            <li>Installer PHP, MySQL, Apache manuellement</li>
+                            <li>Configurer tout un par un</li>
+                            <li>Versions différentes = bugs</li>
                         </ul>
                     </div>
                     <div class="comparison-card good">
                         <h5><i class="fas fa-check-circle"></i> Avec Docker</h5>
                         <ul>
-                            <li>✅ "Ça marche partout pareil"</li>
-                            <li>✅ Une seule commande pour tout</li>
-                            <li>✅ Configuration automatique</li>
-                            <li>✅ Mêmes versions garanties</li>
+                            <li>"Ça marche partout pareil"</li>
+                            <li>Une seule commande pour tout</li>
+                            <li>Configuration automatique</li>
+                            <li>Mêmes versions garanties</li>
                         </ul>
                     </div>
                 </div>
@@ -666,7 +666,7 @@
                 <div class="info-box tip">
                     <i class="fas fa-shipping-fast"></i>
                     <div class="info-box-content">
-                        <h5>Docker = Container maritime 🚢</h5>
+                        <h5>Docker = Container maritime </h5>
                         <p>
                             Imagine un container maritime : peu importe ce qu'il y a dedans, 
                             il peut être transporté par bateau, camion ou train.<br><br>
@@ -693,9 +693,9 @@
   ┌───────────────┐         ┌───────────────┐         ┌───────────────┐
   │  bts-ciel-app │         │  bts-ciel-db  │         │ bts-ciel-pma  │
   │               │         │               │         │               │
-  │  🐘 PHP 8.3   │◄───────►│  🐬 MySQL 8.0 │◄───────►│  phpMyAdmin   │
-  │  🌐 Apache    │         │               │         │               │
-  │  📁 Laravel   │         │  📊 bts_ciel  │         │  Interface    │
+  │   PHP 8.3   │◄───────►│   MySQL 8.0 │◄───────►│  phpMyAdmin   │
+  │   Apache    │         │               │         │               │
+  │   Laravel   │         │   bts_ciel  │         │  Interface    │
   │               │         │               │         │  graphique    │
   │  Port: 80     │         │  Port: 3306   │         │  Port: 8080   │
   └───────────────┘         └───────────────┘         └───────────────┘
@@ -730,8 +730,8 @@
                 <table class="custom-table">
                     <thead>
                         <tr>
-                            <th>Image 📀</th>
-                            <th>Container 📦</th>
+                            <th>Image </th>
+                            <th>Container </th>
                         </tr>
                     </thead>
                     <tbody>
@@ -759,8 +759,8 @@
                     <div class="info-box-content">
                         <h5>Analogie</h5>
                         <p>
-                            <strong>Image</strong> = Recette de cuisine 📖<br>
-                            <strong>Container</strong> = Le plat cuisiné 🍝<br><br>
+                            <strong>Image</strong> = Recette de cuisine <br>
+                            <strong>Container</strong> = Le plat cuisiné <br><br>
                             À partir d'une même recette, tu peux faire plusieurs plats identiques !
                         </p>
                     </div>
@@ -926,14 +926,14 @@ EXPOSE 80</code></pre>
                             docker network create ...<br>
                             docker network connect ...
                         </p>
-                        <p>😵 Trop de commandes !</p>
+                        <p> Trop de commandes !</p>
                     </div>
                     <div class="comparison-card good">
                         <h5><i class="fas fa-check-circle"></i> Avec Docker Compose</h5>
                         <p style="font-family: monospace; font-size: 0.85rem;">
                             docker-compose up -d
                         </p>
-                        <p>😎 Une seule commande !</p>
+                        <p> Une seule commande !</p>
                     </div>
                 </div>
             </div>
@@ -1156,22 +1156,22 @@ sudo chown -R $USER:$USER /var/www/bts-ciel-laravel</code></pre>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>📁 Code source</td>
+                            <td> Code source</td>
                             <td>Tout le dossier</td>
                             <td>PHP, Blade, routes...</td>
                         </tr>
                         <tr>
-                            <td>🐬 Base de données</td>
+                            <td> Base de données</td>
                             <td><code>backup.sql</code></td>
                             <td>Actualités, fichiers, admins</td>
                         </tr>
                         <tr>
-                            <td>🖼️ Images</td>
+                            <td> Images</td>
                             <td><code>public/img/</code></td>
                             <td>Photos, fichiers uploadés</td>
                         </tr>
                         <tr>
-                            <td>⚙️ Configuration</td>
+                            <td> Configuration</td>
                             <td><code>.env</code>, <code>docker-compose.yml</code></td>
                             <td>Paramètres</td>
                         </tr>
@@ -1278,7 +1278,7 @@ sudo chown -R $USER:$USER /var/www/bts-ciel-laravel</code></pre>
                     </div>
 
                     <div class="step">
-                        <h5>Tester ! 🎉</h5>
+                        <h5>Tester ! </h5>
                         <table class="custom-table">
                             <tr>
                                 <td><code>http://localhost</code></td>
