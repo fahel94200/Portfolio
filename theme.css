@@ -705,3 +705,21 @@ img.capped { background: transparent !important; }
 .x-bento > .x-card > .x-cta { margin-top: auto !important; padding-top: 22px; }
 .x-bento > .x-card > .x-tags + .x-link { margin-top: auto; }
 .x-bento > .x-card > .x-tags:last-child { margin-top: auto; padding-top: 18px; }
+
+/* Liens d'action des cartes : de vrais boutons */
+.x-link {
+    display: inline-flex; align-items: center; gap: 10px; margin-top: 20px;
+    padding: 9px 10px 9px 18px !important; border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line-strong);
+    color: #fff !important; font-weight: 600; font-size: 0.9rem; line-height: 1.2; text-decoration: none;
+    transition: background 0.3s, border-color 0.3s, color 0.3s, transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+.x-link i {
+    width: 26px; height: 26px; border-radius: 50%; display: inline-grid; place-items: center; flex: none;
+    background: var(--grad); color: #05070c !important; font-size: 0.72rem;
+    transition: transform 0.35s var(--ease), background 0.3s;
+}
+.x-link:hover { background: #fff; border-color: #fff; color: #05070c !important; transform: translateY(-2px); box-shadow: 0 10px 30px rgba(34, 211, 238, 0.3); }
+.x-link:hover i { transform: translateX(3px); background: #05070c; color: #fff !important; }
+.x-bento > .x-card > .x-link, .x-tl > .x-card > .x-link { padding-top: 9px !important; margin-top: auto; }
+.x-card > :has(+ .x-link) { margin-bottom: 20px !important; }
