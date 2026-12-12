@@ -723,3 +723,9 @@ img.capped { background: transparent !important; }
 .x-link:hover i { transform: translateX(3px); background: #05070c; color: #fff !important; }
 .x-bento > .x-card > .x-link, .x-tl > .x-card > .x-link { padding-top: 9px !important; margin-top: auto; }
 .x-card > :has(+ .x-link) { margin-bottom: 20px !important; }
+
+/* Page CV : lien discret vers la version texte (ATS) */
+.x-cvs > .x-card .x-row { margin-bottom: 12px; }
+.x-ats { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin-bottom: 20px; font-size: 0.84rem; color: var(--muted) !important; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+.x-ats:hover { color: #fff !important; text-decoration-color: var(--cyan); }
+.x-ats i { color: var(--cyan); }
