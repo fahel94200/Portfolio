@@ -113,6 +113,7 @@
             font-weight: 600;
         }
     </style>
+    <link rel="stylesheet" href="theme.css">
 </head>
 <body>
     <!-- Navbar -->
@@ -121,13 +122,14 @@
             <a class="navbar-brand" href="index.html"><i class="fas fa-code"></i> Fahel Brik-Kettou</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
                     <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
                     <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
-                    <li class="nav-item"><a class="nav-link" href="veille.html">Veille Technologique</a></li>
-                    <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
-                    <li class="nav-item"><a class="nav-link" href="experiencePro.html">Experiences professionnelles</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="projets.html">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link" href="jeux.html">Jeux &amp; IA</a></li>
+                    <li class="nav-item"><a class="nav-link" href="veille.html">Veille</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experiencePro.html">Expériences</a></li>
+                    <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
                 </ul>
             </div>
         </div>
@@ -298,10 +300,17 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand"><h3><i class="fas fa-code"></i> Fahel Brik-Kettou</h3><p>Développeur Web & Applicatif</p></div>
-                <div class="footer-links"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="cv.html">CV</a></li><li><a href="veille.html">Veille Technologique</a></li><li><a href="projets.html">Projets</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+                <div class="footer-links"><h4>Navigation</h4><ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="projets.html">Projets</a></li>
+                        <li><a href="jeux.html">Jeux &amp; IA</a></li>
+                        <li><a href="veille.html">Veille</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul></div>
                 <div class="footer-contact"><h4>Contact</h4><p><i class="fas fa-envelope"></i> f.brik94200@gmail.com</p><p><i class="fas fa-map-marker-alt"></i> Ivry-Sur-Seine, 94200</p></div>
             </div>
-            <div class="footer-bottom"><p>&copy; 2025 Fahel Brik-Kettou - Tous droits réservés</p><p class="footer-tech">Portfolio réalisé avec <i class="fas fa-heart"></i> en HTML, Bootstrap, CSS & jQuery</p></div>
+            <div class="footer-bottom"><p>&copy; 2026 Fahel Brik-Kettou - Tous droits réservés</p><p class="footer-tech">Réalisé en HTML, CSS, JavaScript (Canvas, animations natives) et Bootstrap · conçu avec l'IA (Claude Code) · hébergé sur GitHub Pages</p></div>
         </div>
     </footer>
 
@@ -330,5 +339,6 @@
             });
         });
     </script>
+    <script src="site.js" defer></script>
 </body>
 </html>

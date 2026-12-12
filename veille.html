@@ -14,25 +14,27 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.css">
 </head>
 <body>
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <i class="fas fa-code"></i> Fahel Brik-Kettou
+                <i class="fas fa-terminal"></i> Fahel Brik-Kettou
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
                     <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
                     <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="veille.html">Veille Technologique</a></li>
                     <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
-                    <li class="nav-item"><a class="nav-link" href="experiencePro.html">Experiences professionnelles</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="jeux.html">Jeux &amp; IA</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="veille.html">Veille</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experiencePro.html">Expériences</a></li>
+                    <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
                 </ul>
             </div>
         </div>
@@ -907,8 +909,9 @@
                     <ul>
                         <li><a href="index.html">Accueil</a></li>
                         <li><a href="cv.html">CV</a></li>
-                        <li><a href="veille.html">Veille Technologique</a></li>
                         <li><a href="projets.html">Projets</a></li>
+                        <li><a href="jeux.html">Jeux &amp; IA</a></li>
+                        <li><a href="veille.html">Veille</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
@@ -920,7 +923,7 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Fahel Brik-Kettou - Tous droits réservés</p>
-                <p class="footer-tech">Portfolio réalisé avec <i class="fas fa-heart"></i> en HTML, Bootstrap, CSS & jQuery</p>
+                <p class="footer-tech">Réalisé en HTML, CSS, JavaScript (Canvas, animations natives) et Bootstrap · conçu avec l'IA (Claude Code) · hébergé sur GitHub Pages</p>
             </div>
         </div>
     </footer>
@@ -967,5 +970,6 @@
             });
         });
     </script>
+    <script src="site.js" defer></script>
 </body>
 </html>
