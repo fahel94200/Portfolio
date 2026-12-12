@@ -670,3 +670,8 @@ img[src*="ppcv"], .x-portrait img, .profile-image img {
     .x-cta.x-row3 { gap: 6px; }
     .x-cta.x-row3 .btn { padding: 0.6rem 0.55rem !important; }
 }
+
+/* Page CV : boutons des deux cartes à la même hauteur (poussés en bas, juste au-dessus de l'aperçu) */
+.x-cvs > .x-card .x-tags { margin-bottom: 24px; }
+.x-cvs > .x-card .x-row { margin-top: auto !important; margin-bottom: 24px; }
+.x-cvs > .x-card .x-pdf { margin-top: 0 !important; }
