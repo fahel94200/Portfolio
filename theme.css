@@ -675,3 +675,26 @@ img[src*="ppcv"], .x-portrait img, .profile-image img {
 .x-cvs > .x-card .x-tags { margin-bottom: 24px; }
 .x-cvs > .x-card .x-row { margin-top: auto !important; margin-bottom: 24px; }
 .x-cvs > .x-card .x-pdf { margin-top: 0 !important; }
+
+/* Lien "Voir l'aperçu du site" : un vrai bouton, reconnaissable */
+.project-meta .meta-item.meta-cta {
+    background: #fff !important; border: 1px solid #fff !important; color: #05070c !important;
+    border-radius: 999px !important; padding: 0.7rem 1.3rem !important; font-weight: 700 !important;
+    display: inline-flex !important; align-items: center; gap: 10px;
+    box-shadow: 0 10px 34px rgba(34, 211, 238, 0.32), 0 0 0 5px rgba(34, 211, 238, 0.1) !important;
+    transition: transform 0.35s var(--ease), box-shadow 0.35s !important;
+}
+.project-meta .meta-item.meta-cta span, .project-meta .meta-item.meta-cta i { color: #05070c !important; }
+.project-meta .meta-item.meta-cta:hover { transform: translateY(-3px) !important; box-shadow: 0 16px 44px rgba(34, 211, 238, 0.5), 0 0 0 7px rgba(34, 211, 238, 0.14) !important; background: #e6fbff !important; }
+.project-meta .meta-item.meta-cta .meta-arrow { font-size: 0.8rem; transition: transform 0.35s var(--ease); }
+.project-meta .meta-item.meta-cta:hover .meta-arrow { transform: translateX(4px); }
+
+/* Page Expériences : dernières cartes restées claires */
+.context-card, .architecture-diagram, div[style*="background: white"], div[style*="background:white"], div[style*="background: #fff"] {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015)) !important;
+    background-color: var(--surface) !important;
+    border: 1px solid var(--line) !important; border-radius: var(--radius-lg) !important; box-shadow: none !important; color: var(--text) !important;
+}
+.context-card h3 i, .architecture-diagram i { color: var(--cyan) !important; }
+.context-card li, .context-card p { color: var(--muted) !important; }
+img.capped { background: transparent !important; }
