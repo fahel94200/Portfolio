@@ -698,3 +698,10 @@ img[src*="ppcv"], .x-portrait img, .profile-image img {
 .context-card h3 i, .architecture-diagram i { color: var(--cyan) !important; }
 .context-card li, .context-card p { color: var(--muted) !important; }
 img.capped { background: transparent !important; }
+
+/* Cartes d'une même ligne : le lien du bas est toujours à la même hauteur */
+.x-bento > .x-card, .x-steps > .x-card, .x-tl > .x-card { display: flex; flex-direction: column; }
+.x-bento > .x-card > .x-link, .x-tl > .x-card > .x-link { margin-top: auto; padding-top: 20px; align-self: flex-start; }
+.x-bento > .x-card > .x-cta { margin-top: auto !important; padding-top: 22px; }
+.x-bento > .x-card > .x-tags + .x-link { margin-top: auto; }
+.x-bento > .x-card > .x-tags:last-child { margin-top: auto; padding-top: 18px; }
