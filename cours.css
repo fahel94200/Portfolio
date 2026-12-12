@@ -83,3 +83,18 @@ p, li, td { color: var(--muted) !important; }
 img { border-radius: 14px; max-width: 100%; }
 .chapter-number { width: auto !important; height: auto !important; min-width: 44px; line-height: 1.2 !important; text-align: center; }
 .chapter-intro { padding: 16px 20px !important; border: 0 !important; border-left: 2px solid var(--cyan) !important; box-shadow: none !important; line-height: 1.7; }
+
+/* Boutons de retour bien visibles */
+.btn.btn-outline-dark, .main-content .btn {
+    display: inline-flex; align-items: center; gap: 10px; margin: 34px 0 10px;
+    background: #fff !important; color: #05070c !important; border: 1px solid #fff !important;
+    border-radius: 999px !important; padding: 0.95rem 1.9rem !important; font-weight: 700 !important; font-size: 1.02rem !important;
+    box-shadow: 0 12px 40px rgba(34, 211, 238, 0.35), 0 0 0 6px rgba(34, 211, 238, 0.1) !important;
+    text-decoration: none; transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s !important;
+}
+.btn.btn-outline-dark:hover, .main-content .btn:hover { transform: translateY(-3px); box-shadow: 0 18px 50px rgba(34, 211, 238, 0.5), 0 0 0 8px rgba(34, 211, 238, 0.14) !important; background: #e6fbff !important; }
+.btn.btn-outline-dark i { transition: transform 0.35s; }
+.btn.btn-outline-dark:hover i { transform: translateX(-4px); }
+.sidebar .back-link { background: #fff !important; color: #05070c !important; border-color: #fff !important; box-shadow: 0 8px 24px rgba(34, 211, 238, 0.28); }
+.sidebar .back-link:hover { background: #e6fbff !important; }
+.sidebar .back-link i { color: #05070c !important; }
