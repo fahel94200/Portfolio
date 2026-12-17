@@ -1,0 +1,44 @@
+name: Chiffres Roblox
+
+# Chaque matin : relève les visites et favoris publics, puis met à jour jeux/chiffres.json.
+# Lancement manuel : onglet Actions > Chiffres Roblox > Run workflow.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/chiffres-roblox.yml"
+      - ".github/scripts/relever_chiffres.py"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: chiffres-roblox
+
+jobs:
+  relever:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relever les chiffres
+        run: python3 .github/scripts/relever_chiffres.py
+      - name: Enregistrer s'il y a du nouveau
+        id: enregistrer
+        run: |
+          if git diff --quiet -- jeux/chiffres.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Chiffres Roblox du jour" -- jeux/chiffres.json
+          git pull --rebase
+          git push
+          echo "nouveau=oui" >> "$GITHUB_OUTPUT"
+      - name: Republier le site
+        if: steps.enregistrer.outputs.nouveau == 'oui'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

@@ -33,7 +33,7 @@ Dans `jeux.html`, chercher `<div class="g-pair">` et copier une carte complète,
     <span class="g-shot"><img src="jeux/nom-du-jeu/banniere.webp" width="1600" height="780" alt="Décrire l'image" loading="lazy"></span>
     <h3>Nom du jeu</h3>
     <p>Le jeu en deux phrases.</p>
-    <p class="g-meta">0 visites au JOUR MOIS ANNÉE</p>
+    <p class="g-meta"><span data-stat="nom-du-jeu.visites">0</span> visites au <span data-stat-date>JOUR MOIS ANNÉE</span></p>
     <span class="g-more">Voir la fiche</span>
 </a>
 ```
@@ -45,13 +45,21 @@ Penser aussi à :
 - ajouter une ligne dans le tableau « Preuves de réalisation » (`<table class="g-table">`) ;
 - retirer le jeu de la liste « Autres projets » s'il y était.
 
-## 4. Mettre à jour les chiffres
+## 4. Suivre les chiffres du nouveau jeu
 
-Ils sont écrits à la main, avec leur date. À chaque relevé, les reprendre sur la page Roblox du jeu et changer **la date en même temps** dans :
+Les visites et les favoris se mettent à jour seuls, chaque matin. Il suffit de déclarer le jeu dans `jeux/chiffres.json`, en ajoutant une ligne (attention à la virgule à la fin de la ligne précédente) :
 
-- la fiche du jeu (`<dl class="g-figures">` et la phrase juste en dessous) ;
-- `jeux.html` (carte et tableau) ;
-- `index.html` (carte et « visites cumulées »).
+```json
+"nom-du-jeu": { "nom": "Nom du jeu", "placeId": 1234567890, "visites": 0, "favoris": 0 }
+```
+
+`placeId` est le numéro dans l'adresse du jeu : `roblox.com/games/`**`1234567890`**`/…`
+
+Dans les pages, `data-stat="nom-du-jeu.visites"` ou `data-stat="nom-du-jeu.favoris"` affiche le chiffre, et `data-stat-date` la date du relevé. Le nom doit être le même que dans `chiffres.json`.
+
+- Mettre à jour tout de suite : sur GitHub, onglet **Actions** > **Chiffres Roblox** > **Run workflow**.
+- Si Roblox ne répond pas, rien ne change : le site garde les derniers chiffres et leur date.
+- La tâche enregistre un fichier sur GitHub. Avant de travailler sur la copie du PC, récupérer ces changements avec `git pull`.
 
 ## 5. Compléter une fiche existante
 

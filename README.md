@@ -17,6 +17,7 @@ Développeur indépendant de jeux vidéo et développeur web, titulaire du BTS S
 | `projets.html`, `experiencePro.html`, `veille.html`… | projets BTS, stage, veille |
 | `style.css`, `theme.css` | style général |
 | `jeux.css`, `jeux.js` | style et agrandissement des images des pages de jeux |
+| `jeux/chiffres.json`, `chiffres.js` | visites et favoris Roblox, relevés chaque jour par `.github/workflows/chiffres-roblox.yml` |
 
 Site statique : HTML, CSS, JavaScript et Bootstrap, hébergé par GitHub Pages.
 
