@@ -26,9 +26,10 @@ Pour convertir en WebP : https://squoosh.app (qualité 80).
 
 ## 3. L'ajouter à la page « Mes créations vidéoludiques »
 
-Dans `jeux.html`, chercher `<div class="g-pair">` et copier une carte complète, de `<a class="g-card"` jusqu'à `</a>` :
+Dans `jeux.html`, chercher la carte de Steal a Wand (`<a class="g-card g-solo"`, jusqu'à son `</a>`) et coller ce bloc juste après :
 
 ```html
+<div class="g-pair">
 <a class="g-card" href="jeu-nom-du-jeu.html">
     <span class="g-shot"><img src="jeux/nom-du-jeu/banniere.webp" width="1600" height="780" alt="Décrire l'image" loading="lazy"></span>
     <h3>Nom du jeu</h3>
@@ -36,9 +37,10 @@ Dans `jeux.html`, chercher `<div class="g-pair">` et copier une carte complète,
     <p class="g-meta"><span data-stat="nom-du-jeu.visites">0</span> visites au <span data-stat-date>JOUR MOIS ANNÉE</span></p>
     <span class="g-more">Voir la fiche</span>
 </a>
+</div>
 ```
 
-Les cartes se rangent deux par deux. Pour l'accueil, faire la même chose dans `index.html`.
+Les cartes se rangent deux par deux : mettre la suivante dans le même `<div class="g-pair">`. Pour un jeu plus discret, ajouter seulement une ligne dans la liste « Autres projets ». Pour l'accueil, faire la même chose dans `index.html`.
 
 Penser aussi à :
 
