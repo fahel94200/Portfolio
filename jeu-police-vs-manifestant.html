@@ -23,8 +23,12 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="theme.css?v=jeux1">
-    <link rel="stylesheet" href="jeux.css?v=jeux2">
+    <link rel="stylesheet" href="jeux.css?v=jeux5">
     <script>document.documentElement.className+=" js";</script>
+    <link rel="stylesheet" href="motion.css?v=4">
+    <script src="motion-nav.js?v=4"></script>
+    <link rel="expect" href="#sous-image" blocking="render">
+    <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
     <!--NAV-->
@@ -65,6 +69,7 @@
             <img src="jeux/police-vs-manifestant/bastille.webp" srcset="jeux/police-vs-manifestant/bastille-800.webp 800w, jeux/police-vs-manifestant/bastille.webp 1600w" sizes="94vw" width="1600" height="715" alt="La colonne de la Bastille dans un Paris stylisé en 3D" fetchpriority="high">
             <figcaption class="g-cap">La place de la Bastille, un des cinq objectifs possibles. Capture en jeu.</figcaption>
         </figure>
+        <span id="sous-image" hidden></span>
         <div class="g-block">
             <div class="x-wrap">
                 <dl class="g-figures">
@@ -266,8 +271,9 @@ if blue == 0 then blueProgress = 0 end</code></pre></figure>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
     <script src="site.js?v=jeux1" defer></script>
-    <script src="jeux.js?v=jeux1" defer></script>
-    <script src="chiffres.js?v=1" defer></script>
+    <script src="jeux.js?v=jeux3" defer></script>
+    <script src="chiffres.js?v=2" defer></script>
     <!--/FOOT-->
+    <script src="motion.js?v=4" defer></script>
 </body>
 </html>

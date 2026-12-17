@@ -56,7 +56,7 @@ ol.g-rows > li::before { content: counter(r); font-family: var(--serif); font-si
 .g-shot { display: block; overflow: hidden; border-radius: 6px; background: var(--bg-2); }
 .g-shot img { display: block; width: 100%; height: auto; object-fit: cover; border-radius: 0 !important; transition: transform 0.9s var(--ease); }
 .g-feature:hover .g-shot img, .g-card:hover .g-shot img { transform: scale(1.025); }
-.g-feature .g-shot img { aspect-ratio: 1561 / 761; }
+.g-feature .g-shot img { aspect-ratio: 2 / 1; object-position: 50% 14%; }
 .g-feature-body { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px clamp(28px, 5vw, 80px); width: min(1180px, 92vw); margin: 26px auto 0; align-items: start; }
 .g-feature-name { font-size: clamp(2.6rem, 7vw, 5.4rem); line-height: 0.95; letter-spacing: -0.04em !important; margin: 0; }
 .g-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 4vw, 56px); margin-top: clamp(52px, 7vw, 92px); }
@@ -139,7 +139,7 @@ ol.g-rows > li::before { content: counter(r); font-family: var(--serif); font-si
 .g-zoom { width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; margin: 0; background: rgba(23, 25, 28, 0.95); }
 .g-zoom::backdrop { background: rgba(23, 25, 28, 0.6); }
 .g-zoom[open] { display: grid; grid-template-rows: 1fr auto; }
-.g-zoom img { width: 100%; height: 100%; min-height: 0; object-fit: contain; padding: 64px 16px 8px; border-radius: 0; }
+.g-zoom img { place-self: center; width: auto; height: auto; max-width: calc(100vw - 32px); max-height: calc(100dvh - 150px); margin-top: 60px; border-radius: 4px; }
 .g-zoom p { color: #ece7dc; text-align: center; margin: 0; padding: 10px 90px 24px; line-height: 1.5; }
 .g-zoom button { position: absolute; background: transparent; color: #f6f3ec; border: 1px solid rgba(246, 243, 236, 0.5); border-radius: 4px; min-width: 44px; height: 44px; padding: 0 16px; font: 500 1rem var(--sans); cursor: pointer; }
 .g-zoom button:hover { background: #f6f3ec; color: #17191c; }
@@ -168,7 +168,7 @@ ol.g-rows > li::before { content: counter(r); font-family: var(--serif); font-si
     .g-maps { gap: 20px 12px; }
     .g-gallery figure, .g-gallery figure.l { grid-column: 1 / -1; }
     .g-actions .btn { flex: 1 1 100%; text-align: center; }
-    .g-banner img, .g-feature .g-shot img { aspect-ratio: 4 / 3; }
+    .g-banner img { aspect-ratio: 4 / 3; }
     .g-code pre { padding: 18px; font-size: 0.78rem; }
     .g-zoom p { padding: 8px 16px 74px; }
 }

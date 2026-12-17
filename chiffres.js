@@ -8,7 +8,7 @@
     function ok(n) { return typeof n === 'number' && isFinite(n) && n >= 0; }
     function fr(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f'); }
 
-    fetch('jeux/chiffres.json', { cache: 'no-cache' }).then(function (r) {
+    window.chiffresPrets = fetch('jeux/chiffres.json', { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error(r.status);
         return r.json();
     }).then(function (d) {

@@ -25,14 +25,31 @@
         a.addEventListener('click', function (e) {
             if (e.ctrlKey || e.metaKey || e.shiftKey) return;
             e.preventDefault();
-            show(i);
-            box.showModal();
+            morph(a.querySelector('img'), function () { show(i); box.showModal(); }, img);
         });
     });
-    box.querySelector('.x').addEventListener('click', function () { box.close(); });
+    /* Transition fluide si le navigateur la propose, ouverture directe sinon */
+    function morph(from, change, to) {
+        if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) { change(); return; }
+        from.style.viewTransitionName = 'capture';
+        var t = document.startViewTransition(function () {
+            from.style.viewTransitionName = '';
+            change();
+            to.style.viewTransitionName = 'capture';
+            return to.decode ? Promise.race([to.decode().catch(function () {}), new Promise(function (r) { setTimeout(r, 600); })]) : undefined;
+        });
+        t.finished.finally(function () { from.style.viewTransitionName = to.style.viewTransitionName = ''; });
+    }
+    function leave() {
+        var thumb = links[at].querySelector('img'), r = thumb.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > innerHeight) { box.close(); return; }
+        morph(img, function () { box.close(); }, thumb);
+    }
+    box.querySelector('.x').addEventListener('click', leave);
+    box.addEventListener('cancel', function (e) { e.preventDefault(); leave(); });
     box.querySelector('.p').addEventListener('click', function () { show(at - 1); });
     box.querySelector('.n').addEventListener('click', function () { show(at + 1); });
-    box.addEventListener('click', function (e) { if (e.target === img || e.target === box) box.close(); });
+    box.addEventListener('click', function (e) { if (e.target === img || e.target === box) leave(); });
     box.addEventListener('keydown', function (e) {
         if (e.key === 'ArrowLeft') show(at - 1);
         if (e.key === 'ArrowRight') show(at + 1);

@@ -23,8 +23,12 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="theme.css?v=jeux1">
-    <link rel="stylesheet" href="jeux.css?v=jeux2">
+    <link rel="stylesheet" href="jeux.css?v=jeux5">
     <script>document.documentElement.className+=" js";</script>
+    <link rel="stylesheet" href="motion.css?v=4">
+    <script src="motion-nav.js?v=4"></script>
+    <link rel="expect" href="#sous-image" blocking="render">
+    <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
     <!--NAV-->
@@ -62,9 +66,10 @@
             </div>
         </header>
         <figure class="g-banner g-wide">
-            <img src="jeux/crown-rush/barn-rush.webp" srcset="jeux/crown-rush/barn-rush-800.webp 800w, jeux/crown-rush/barn-rush.webp 1561w" sizes="94vw" width="1561" height="761" alt="Trois personnages courent dans une prairie clôturée, un volcan en éruption derrière eux" fetchpriority="high">
-            <figcaption class="g-cap">Barn Rush, la première carte. Image réalisée dans le moteur du jeu.</figcaption>
+            <img src="jeux/crown-rush/illustration.webp" srcset="jeux/crown-rush/illustration-800.webp 800w, jeux/crown-rush/illustration.webp 1600w" sizes="94vw" width="1600" height="900" alt="Un joueur se jette vers une couronne dorée au-dessus de la lave" style="aspect-ratio:2/1;object-position:50% 14%;background:url(jeux/crown-rush/illustration-800.webp) center/cover" fetchpriority="high">
+            <figcaption class="g-cap">Illustration officielle du jeu, réalisée avec l'aide de l'IA. Les captures en jeu sont plus bas.</figcaption>
         </figure>
+        <span id="sous-image" hidden></span>
         <div class="g-block">
             <div class="x-wrap">
                 <dl class="g-figures">
@@ -301,8 +306,9 @@ end</code></pre></figure>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
     <script src="site.js?v=jeux1" defer></script>
-    <script src="jeux.js?v=jeux1" defer></script>
-    <script src="chiffres.js?v=1" defer></script>
+    <script src="jeux.js?v=jeux3" defer></script>
+    <script src="chiffres.js?v=2" defer></script>
     <!--/FOOT-->
+    <script src="motion.js?v=4" defer></script>
 </body>
 </html>
