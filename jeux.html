@@ -3,25 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="8 jeux vidéo multijoueurs conçus par Fahel Brik-Kettou en pilotant des agents IA : méthode, compétences IA, serveurs MCP, automatisation.">
+    <title>Mes créations vidéoludiques - Fahel Brik-Kettou</title>
+    <meta name="description" content="Fahel Brik-Kettou, développeur indépendant de jeux vidéo : Crown Rush, Steal a Wand, Police VS Manifestant. Fiches détaillées, compétences, méthode et preuves.">
     <meta name="author" content="Fahel Brik-Kettou">
-    <meta name="theme-color" content="#05070c">
-    <title>Jeux vidéo & IA — Fahel Brik-Kettou</title>
+    <meta name="theme-color" content="#f6f3ec">
     <meta property="og:site_name" content="Portfolio - Fahel Brik-Kettou">
-    <meta property="og:title" content="Portfolio - Fahel Brik-Kettou">
-    <meta property="og:description" content="Portfolio de Fahel Brik-Kettou : titulaire du BTS SIO, développement, réseau et cybersécurité, création de jeux vidéo et usage avancé de l'IA. Alternance recherchée pour septembre 2027.">
+    <meta property="og:title" content="Mes créations vidéoludiques - Fahel Brik-Kettou">
+    <meta property="og:description" content="Fahel Brik-Kettou, développeur indépendant de jeux vidéo : Crown Rush, Steal a Wand, Police VS Manifestant. Fiches détaillées, compétences, méthode et preuves.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://fahel94200.github.io/Portfolio/ppcv.jpg">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Portfolio - Fahel Brik-Kettou">
+    <meta property="og:image" content="https://fahel94200.github.io/Portfolio/jeux/crown-rush/partage.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mes créations vidéoludiques - Fahel Brik-Kettou">
 
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="theme.css?v=clair1">
+    <link rel="stylesheet" href="theme.css?v=jeux1">
+    <link rel="stylesheet" href="jeux.css?v=jeux1">
     <script>document.documentElement.className+=" js";</script>
 </head>
 <body>
@@ -35,284 +37,201 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-lg-center">
                     <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
-                    <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="jeux.html">Jeux vidéo</a></li>
                     <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="jeux.html">Jeux &amp; IA</a></li>
-                    <li class="nav-item"><a class="nav-link" href="veille.html">Veille</a></li>
                     <li class="nav-item"><a class="nav-link" href="experiencePro.html">Expériences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
+                    <li class="nav-item"><a class="nav-link" href="veille.html">Veille</a></li>
                     <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
                 </ul>
             </div>
         </div>
     </nav>
-    
-    <section class="page-header-cv">
-        <div class="container">
-            <div class="header-content text-center">
-                <div class="header-icon"><i class="fas fa-gamepad"></i></div>
-                <span class="x-eyebrow" style="margin-bottom:18px">Projets personnels</span>
-                <h1>Jeux vidéo &amp; IA</h1>
-                <p class="lead" style="max-width:760px;margin:14px auto 0">Sur mon temps libre, je conçois des jeux multijoueurs complets en pilotant des agents IA. C'est mon terrain d'entraînement : j'y ai appris à cadrer, automatiser, tester et finir un projet.</p>
-            </div>
-        </div>
-    </section>
+    <!--/NAV-->
 
-    <section class="x-section" style="padding-top:60px;padding-bottom:0">
-        <div class="x-wrap">
-            <div class="x-stats" data-reveal>
-                <div class="x-stat"><b data-count="8">0</b><span>jeux multijoueurs conçus de A à Z</span></div>
-                <div class="x-stat"><b data-count="7">0</b><span>langues pour le jeu le plus traduit</span></div>
-                <div class="x-stat"><b data-count="7">0</b><span>serveurs MCP installés et reliés à l'IA</span></div>
-                <div class="x-stat"><b data-count="105">0</b><span>modèles 3D produits pour un seul jeu</span></div>
+    <main class="g-page">
+        <header class="x-wrap">
+            <h1 class="g-title mid">Mes créations vidéoludiques</h1>
+            <div class="g-top">
+                <p class="g-lead">Je suis développeur indépendant. Je conçois mes jeux seul, de l'idée à la publication, et j'apprends à chaque projet.</p>
+                <p class="g-lead" style="font-size:1.02rem;color:var(--soft)">Titulaire du BTS SIO option SLAM, obtenu en juillet 2026 avec 13,5/20 de moyenne. Autodidacte en développement de jeux, principalement sur Roblox Studio.</p>
             </div>
+        </header>
+        <div class="g-wide" style="margin-top:clamp(30px,4vw,52px)">
+                <a class="g-feature" href="jeu-crown-rush.html">
+                    <span class="g-shot"><img src="jeux/crown-rush/barn-rush.webp" srcset="jeux/crown-rush/barn-rush-800.webp 800w, jeux/crown-rush/barn-rush.webp 1561w" sizes="94vw" width="1561" height="761" alt="Course au pied du volcan dans Crown Rush" fetchpriority="high"></span>
+                    <span class="g-feature-body">
+                        <span class="g-feature-name x-title" role="heading" aria-level="2">Crown Rush</span>
+                        <span>
+                            <span class="g-lead" style="display:block">Une course multijoueur où le sol est avalé derrière vous. Huit cartes, des bots, et une seule couronne par manche. C'est mon projet principal.</span>
+                            <span class="g-meta" style="display:block;margin-top:14px !important">5&#8239;235 visites et 90 favoris au 17 décembre 2026</span>
+                            <span class="g-more">Découvrir Crown Rush</span>
+                        </span>
+                    </span>
+                </a>
         </div>
-    </section>
-
-    <section class="x-section">
         <div class="x-wrap">
-            <div class="x-head" data-reveal>
-                <span class="x-eyebrow">Les jeux</span>
-                <h2 class="x-h2">8 jeux, <span class="x-grad">8 genres différents</span>.</h2>
-                <p class="x-lead">Chacun m'a obligé à résoudre un problème nouveau : une IA de monstre, une économie, des bots, une caméra de cinéma, un anti-triche.</p>
-            </div>
-            <div class="x-games">
-                <article class="x-card x-game" data-tilt data-reveal style="--g:linear-gradient(135deg,#4c1d95,#be185d);--d:0ms">
-                    <div class="cover"><span class="num">01</span><span class="x-tag">Roblox</span><i class="fas fa-wand-magic-sparkles"></i></div>
-                    <div class="body">
-                        <span class="genre">Collecte · boss</span>
+                <div class="g-pair">
+                    <a class="g-card" href="jeu-steal-a-wand.html">
+                        <span class="g-shot"><img src="jeux/steal-a-wand/lave.webp" srcset="jeux/steal-a-wand/lave-800.webp 800w, jeux/steal-a-wand/lave.webp 1563w" sizes="(max-width: 640px) 94vw, 46vw" width="1563" height="761" alt="La forteresse de lave de Steal a Wand" loading="lazy" decoding="async"></span>
                         <h3>Steal a Wand</h3>
-                        <p>Voler des baguettes gardées par des boss, traverser 8 biomes et fuir sur un balai avant de se faire rattraper.</p>
-                        <div class="x-tags"><span class="x-tag">8 boss riggés et animés</span><span class="x-tag">Boutique &amp; fusion</span><span class="x-tag">Classement mondial</span><span class="x-tag">Récompenses quotidiennes</span></div>
-                    </div>
-                </article>
-                <article class="x-card x-game" data-tilt data-reveal style="--g:linear-gradient(135deg,#b45309,#dc2626);--d:90ms">
-                    <div class="cover"><span class="num">02</span><span class="x-tag">Roblox</span><i class="fas fa-crown"></i></div>
-                    <div class="body">
-                        <span class="genre">Course à obstacles</span>
-                        <h3>Crown Rush</h3>
-                        <p>Course à élimination façon party game : on vote pour une carte, la lave monte, le premier à la couronne gagne.</p>
-                        <div class="x-tags"><span class="x-tag">7+ cartes</span><span class="x-tag">Bots</span><span class="x-tag">Mode spectateur</span><span class="x-tag">7 langues</span><span class="x-tag">Caméra cinématique</span></div>
-                    </div>
-                </article>
-                <article class="x-card x-game" data-tilt data-reveal style="--g:linear-gradient(135deg,#be185d,#7c3aed);--d:180ms">
-                    <div class="cover"><span class="num">03</span><span class="x-tag">Roblox</span><i class="fas fa-store"></i></div>
-                    <div class="body">
-                        <span class="genre">Gestion de boutique</span>
-                        <h3>Squishy Paradise</h3>
-                        <p>Tenir une boutique de squishies : commander, mettre en rayon, servir des clients typés, embaucher, s'agrandir.</p>
-                        <div class="x-tags"><span class="x-tag">38 objets à collectionner</span><span class="x-tag">Marché qui évolue</span><span class="x-tag">Employés</span><span class="x-tag">6 langues</span></div>
-                    </div>
-                </article>
-                <article class="x-card x-game" data-tilt data-reveal style="--g:linear-gradient(135deg,#7f1d1d,#111827);--d:0ms">
-                    <div class="cover"><span class="num">04</span><span class="x-tag">Roblox</span><i class="fas fa-ghost"></i></div>
-                    <div class="body">
-                        <span class="genre">Horreur coopérative</span>
-                        <h3>Horror Christmas</h3>
-                        <p>À 1-4 joueurs, s'échapper d'un centre commercial la nuit de Noël, traqué par un monstre qui chasse au bruit.</p>
-                        <div class="x-tags"><span class="x-tag">IA du monstre à 9 états</span><span class="x-tag">Mécanique de bruit</span><span class="x-tag">21 cachettes</span><span class="x-tag">Son 3D</span></div>
-                    </div>
-                </article>
-                <article class="x-card x-game" data-tilt data-reveal style="--g:linear-gradient(135deg,#1e3a8a,#0f766e);--d:90ms">
-                    <div class="cover"><span class="num">05</span><span class="x-tag">Roblox</span><i class="fas fa-shield"></i></div>
-                    <div class="body">
-                        <span class="genre">Bataille en équipe</span>
+                        <p>Voler la baguette d'un gardien endormi et s'enfuir avant qu'il n'attrape le voleur. Huit territoires, huit créatures animées.</p>
+                        <p class="g-meta">360 visites au 17 décembre 2026</p>
+                        <span class="g-more">Voir la fiche</span>
+                    </a>
+                    <a class="g-card" href="jeu-police-vs-manifestant.html">
+                        <span class="g-shot"><img src="jeux/police-vs-manifestant/bastille.webp" srcset="jeux/police-vs-manifestant/bastille-800.webp 800w, jeux/police-vs-manifestant/bastille.webp 1600w" sizes="(max-width: 640px) 94vw, 46vw" width="1600" height="715" alt="La place de la Bastille dans Police VS Manifestant" loading="lazy" decoding="async"></span>
                         <h3>Police VS Manifestant</h3>
-                        <p>Deux camps s'affrontent dans un Paris stylisé, jusqu'à 25 contre 25 avec des bots, autour d'objectifs à capturer.</p>
-                        <div class="x-tags"><span class="x-tag">Combat validé par le serveur</span><span class="x-tag">Véhicules</span><span class="x-tag">Bots avec pathfinding</span><span class="x-tag">PC · mobile · manette</span></div>
-                    </div>
-                </article>
-                <article class="x-card x-game" data-tilt data-reveal style="--g:linear-gradient(135deg,#166534,#0e7490);--d:180ms">
-                    <div class="cover"><span class="num">06</span><span class="x-tag">Roblox</span><i class="fas fa-seedling"></i></div>
-                    <div class="body">
-                        <span class="genre">Simulateur de jardin</span>
-                        <h3>Catch Your Flower</h3>
-                        <p>Attraper des fleurs rares sur une rivière partagée, les planter pour gagner des pièces, défendre son jardin.</p>
-                        <div class="x-tags"><span class="x-tag">50 fleurs × 5 mutations</span><span class="x-tag">Tirages testés sur 200 000 essais</span><span class="x-tag">4 classements</span><span class="x-tag">Événement saisonnier</span></div>
-                    </div>
-                </article>
-                <article class="x-card x-game" data-tilt data-reveal style="--g:linear-gradient(135deg,#9a3412,#7c3aed);--d:0ms">
-                    <div class="cover"><span class="num">07</span><span class="x-tag">Roblox</span><i class="fas fa-egg"></i></div>
-                    <div class="body">
-                        <span class="genre">RPG de collection</span>
-                        <h3>Egg and Monster</h3>
-                        <p>Faire éclore des créatures, explorer 6 biomes, équiper des artefacts et affronter des boss.</p>
-                        <div class="x-tags"><span class="x-tag">105 modèles voxel</span><span class="x-tag">32 artefacts</span><span class="x-tag">Inventaire &amp; index</span><span class="x-tag">Portails</span></div>
-                    </div>
-                </article>
-                <article class="x-card x-game" data-tilt data-reveal style="--g:linear-gradient(135deg,#312e81,#a21caf);--d:90ms">
-                    <div class="cover"><span class="num">08</span><span class="x-tag">Roblox</span><i class="fas fa-magnifying-glass"></i></div>
-                    <div class="body">
-                        <span class="genre">Jeu des 7 différences</span>
-                        <h3>Magic Spot</h3>
-                        <p>Trouver les différences entre deux images dans un univers de sorciers, seul, en coopération ou en course.</p>
-                        <div class="x-tags"><span class="x-tag">Niveaux générés par pipeline</span><span class="x-tag">3 vies · indices</span><span class="x-tag">Multijoueur à 6</span></div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="x-section" style="padding-top:0">
-        <div class="x-wrap">
-            <div class="x-head" data-reveal>
-                <span class="x-eyebrow">Ce qu'il y a sous le capot</span>
-                <h2 class="x-h2">De vrais sujets <span class="x-grad">de développeur</span>.</h2>
-            </div>
-            <div class="x-bento">
-                <article class="x-card " data-reveal style="--d:0ms">
-                    <div class="x-ico "><i class="fas fa-server"></i></div>
-                    <h3>Architecture client / serveur</h3>
-                    <p>Le serveur fait autorité : chaque action du joueur est revérifiée avant d'être acceptée, pour bloquer la triche.</p>
-                </article>
-                <article class="x-card " data-reveal style="--d:90ms">
-                    <div class="x-ico g"><i class="fas fa-database"></i></div>
-                    <h3>Données des joueurs</h3>
-                    <p>Sauvegarde fiable avec verrou de session, pour ne jamais perdre ni dupliquer une progression.</p>
-                </article>
-                <article class="x-card " data-reveal style="--d:180ms">
-                    <div class="x-ico a"><i class="fas fa-coins"></i></div>
-                    <h3>Boutique &amp; achats</h3>
-                    <p>Produits et passes créés par API, traitement des achats idempotent : un achat payé est toujours livré, une seule fois.</p>
-                </article>
-                <article class="x-card " data-reveal style="--d:0ms">
-                    <div class="x-ico p"><i class="fas fa-brain"></i></div>
-                    <h3>IA de jeu</h3>
-                    <p>Monstre à 9 états qui patrouille, écoute et poursuit ; bots qui trouvent leur chemin et jouent comme des joueurs.</p>
-                </article>
-                <article class="x-card " data-reveal style="--d:90ms">
-                    <div class="x-ico v"><i class="fas fa-language"></i></div>
-                    <h3>Traduction</h3>
-                    <p>Jusqu'à 7 langues par jeu, poussées par script vers la plateforme.</p>
-                </article>
-                <article class="x-card " data-reveal style="--d:180ms">
-                    <div class="x-ico "><i class="fas fa-mobile-screen"></i></div>
-                    <h3>Tests multi-appareils</h3>
-                    <p>Chaque version est testée sur téléphone, PC et manette avant d'être validée.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="x-section" style="padding-top:0" id="ia">
-        <div class="x-wrap">
-            <div class="row g-5 align-items-center">
-                <div class="col-lg-6" data-reveal="left">
-                    <span class="x-eyebrow">Intelligence artificielle</span>
-                    <h2 class="x-h2">Je sais <span class="x-grad">faire travailler</span> une IA.</h2>
-                    <p class="x-lead">Tout ce que je produis aujourd'hui passe par l'IA. Mon rôle : définir le besoin, fournir les bons outils, poser des règles, puis contrôler le résultat. C'est une compétence à part entière, et je l'exerce tous les jours.</p>
-                    <ul class="x-list">
-                        <li><strong>Cadrer</strong> — cahier des charges, règles de projet écrites, journal des décisions.</li>
-                        <li><strong>Outiller</strong> — brancher l'IA sur mes logiciels pour qu'elle agisse au lieu de seulement conseiller.</li>
-                        <li><strong>Vérifier</strong> — relecture par un second agent, tests automatiques, essais réels sur téléphone.</li>
-                        <li><strong>Capitaliser</strong> — transformer ce qui a marché en procédure réutilisable.</li>
-                    </ul>
+                        <p>Deux équipes, une place de Paris tenue secrète, jusqu'à 25 contre 25 avec des bots et des véhicules.</p>
+                        <p class="g-meta">2&#8239;320 visites au 17 décembre 2026</p>
+                        <span class="g-more">Voir la fiche</span>
+                    </a>
                 </div>
-                <div class="col-lg-6" data-reveal="right">
-                    <div class="x-term">
-                        <div class="bar"><i></i><i></i><i></i><span>fahel@atelier — session agent</span></div>
-                        <div class="out" data-term='["<span class=\"d\">$</span> <span class=\"c\">claude</span> \"crée le boss du biome glace\"", "<span class=\"d\">→ charge la skill stud-monsters-and-biomes</span>", "<span class=\"v\">◆ blender</span> modélise, rigge et anime le boss", "<span class=\"v\">◆ roblox-studio</span> importe, branche l&#39;IA et les effets", "<span class=\"v\">◆ sous-agent</span> audit sécurité des échanges réseau", "<span class=\"v\">◆ simulateur</span> capture sur iPhone, vérifie l&#39;interface", "<span class=\"g\">boss jouable · 7 animations · sons</span>", "<span class=\"d\">→ rapport écrit : fait, testé, à revoir</span>"]'></div>
-                    </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">Autres projets</h2>
+                <div class="g-prose">
+                    <dl class="g-rows">
+                        <div><dt><a href="https://www.roblox.com/games/113361359921280" target="_blank" rel="noopener">Catch a Flower</a></dt><dd>Simulateur de jardin : attraper des fleurs rares sur une rivière partagée et les planter. Publié, 105 visites.</dd></div>
+                        <div><dt><a href="https://www.roblox.com/games/134124625453224" target="_blank" rel="noopener">Spotter &amp; The 7 Differences</a></dt><dd>Jeu des sept différences, seul ou à plusieurs. Publié, 16 visites.</dd></div>
+                        <div><dt>Squishy Paradise</dt><dd>Gestion d'une boutique d'objets à collectionner. En développement.</dd></div>
+                        <div><dt>Horror Christmas</dt><dd>Jeu d'horreur coopératif dans un centre commercial, avec un monstre qui chasse au bruit. En développement.</dd></div>
+                        <div><dt>Egg and Monster</dt><dd>Collection de créatures à travers six territoires. Prototype, non publié.</dd></div>
+                    </dl><p class="g-note">Chiffres publics relevés sur Roblox le 17 décembre 2026. « En développement » signifie que le jeu n'est pas encore ouvert au public.</p>
                 </div>
             </div>
         </div>
-    </section>
-
-    <section class="x-section" style="padding-top:0">
-        <div class="x-wrap">
-            <div class="x-head" data-reveal>
-                <span class="x-eyebrow">Compétences IA</span>
-                <h2 class="x-h2">Ce que je maîtrise, <span class="x-grad">concrètement</span>.</h2>
-            </div>
-            <div class="x-bento">
-                <article class="x-card w7" data-reveal style="--d:0ms">
-                    <div class="x-ico v"><i class="fas fa-robot"></i></div>
-                    <h3>Agents de développement</h3>
-                    <p>Claude Code au quotidien : je découpe un besoin en étapes, je laisse l'agent écrire et exécuter, puis je relis et je teste. Je sais quand lui faire confiance et quand reprendre la main.</p>
-                    <div class="x-tags"><span class="x-tag">Claude Code</span><span class="x-tag">ChatGPT</span><span class="x-tag">Mémoire de projet</span><span class="x-tag">Fichiers de règles</span></div>
-                </article>
-                <article class="x-card w5" data-reveal style="--d:90ms">
-                    <div class="x-ico "><i class="fas fa-plug"></i></div>
-                    <h3>Serveurs MCP</h3>
-                    <p>7 serveurs installés et configurés pour relier l'IA à Roblox Studio, Blender, Blockbench, à la synthèse vocale et à la génération vidéo.</p>
-                </article>
-                <article class="x-card w5" data-reveal style="--d:0ms">
-                    <div class="x-ico a"><i class="fas fa-wand-magic-sparkles"></i></div>
-                    <h3>Skills sur mesure</h3>
-                    <p>J'écris mes propres procédures réutilisables : caméra d'introduction, création de boss, miniatures, recherche d'alternance.</p>
-                </article>
-                <article class="x-card w7" data-reveal style="--d:90ms">
-                    <div class="x-ico p"><i class="fas fa-diagram-project"></i></div>
-                    <h3>Orchestration multi-agents</h3>
-                    <p>Sous-agents lancés en parallèle, sessions dérivées, conseil de plusieurs IA pour équilibrer une économie de jeu, session autonome de nuit avec rapport au réveil.</p>
-                </article>
-                <article class="x-card " data-reveal style="--d:0ms">
-                    <div class="x-ico g"><i class="fas fa-pen-nib"></i></div>
-                    <h3>Prompt engineering</h3>
-                    <p>Méthode de miniatures tirée de l'analyse de 20 visuels performants ; planches de référence pour la 3D ; briefs précis.</p>
-                </article>
-                <article class="x-card " data-reveal style="--d:90ms">
-                    <div class="x-ico "><i class="fas fa-microchip"></i></div>
-                    <h3>IA en local</h3>
-                    <p>Génération de vidéo et clonage de voix sur ma propre carte graphique, pipeline de vidéos courtes dans Docker.</p>
-                </article>
-                <article class="x-card " data-reveal style="--d:180ms">
-                    <div class="x-ico v"><i class="fas fa-cloud-arrow-up"></i></div>
-                    <h3>Automatisation par API</h3>
-                    <p>Scripts qui envoient les modèles, créent les produits et poussent les traductions, clé d'accès gardée hors du code.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="x-section" style="padding-top:0">
-        <div class="x-wrap">
-            <div class="x-head" data-reveal>
-                <span class="x-eyebrow">Méthode</span>
-                <h2 class="x-h2">D'une idée à un jeu <span class="x-grad">jouable</span>.</h2>
-            </div>
-            <div class="x-steps">
-                <article class="x-card x-step" data-reveal style="--d:0ms">
-                    <div class="x-ico "><i class="fas fa-lightbulb"></i></div>
-                    <h3>Cadrer</h3>
-                    <p>Idée, cahier des charges, règles du projet. L'IA sait ce qu'elle a le droit de faire.</p>
-                </article>
-                <article class="x-card x-step" data-reveal style="--d:90ms">
-                    <div class="x-ico v"><i class="fas fa-cubes"></i></div>
-                    <h3>Construire</h3>
-                    <p>Cartes et modèles générés par scripts Blender, code écrit et branché par l'agent.</p>
-                </article>
-                <article class="x-card x-step" data-reveal style="--d:180ms">
-                    <div class="x-ico g"><i class="fas fa-vial"></i></div>
-                    <h3>Tester</h3>
-                    <p>Simulateur de téléphone, scripts d'auto-test, relecture par un second agent.</p>
-                </article>
-                <article class="x-card x-step" data-reveal style="--d:270ms">
-                    <div class="x-ico a"><i class="fas fa-rocket"></i></div>
-                    <h3>Finir</h3>
-                    <p>Icônes, miniatures, traductions, bande-annonce, mise à jour.</p>
-                </article>
-            </div>
-            <div class="x-marquee" aria-hidden="true" style="margin-top:44px">
-                <div class="track">
-                    <span>Claude Code</span><span>Roblox Studio</span><span>Luau</span><span>Blender</span><span>Blockbench</span><span>Figma</span><span>ForgeGUI</span><span>ElevenLabs</span><span>ChatGPT</span><span>Open Cloud API</span><span>Python</span><span>Docker</span><span>MCP</span><span>Claude Code</span><span>Roblox Studio</span><span>Luau</span><span>Blender</span><span>Blockbench</span><span>Figma</span><span>ForgeGUI</span><span>ElevenLabs</span><span>ChatGPT</span><span>Open Cloud API</span><span>Python</span><span>Docker</span><span>MCP</span>
+        <div class="g-block" id="competences">
+            <div class="x-wrap">
+                <h2 class="g-h2">Ce que je sais faire</h2>
+                <p class="g-lead">Chaque compétence renvoie à quelque chose de visible dans mes jeux.</p>
+                <div class="g-three">
+                    <div>
+                        <h3 class="g-h3">Programmation</h3>
+                        <ul>
+                            <li><b>Lua / Luau</b>Le langage de tous mes jeux Roblox</li>
+                            <li><b>Systèmes de jeu</b>Manches, sauvegarde, économie, bots, véhicules</li>
+                            <li><b>Logique client / serveur</b>Décider où chaque calcul doit avoir lieu</li>
+                            <li><b>Débogage</b>Reproduire, mesurer, corriger, revérifier</li>
+                            <li><b>Optimisation</b>Une conduite devenue fluide en la calculant chez le joueur</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="g-h3">Game design</h3>
+                        <ul>
+                            <li><b>Mécaniques</b>Une règle claire au centre de chaque jeu</li>
+                            <li><b>Gameplay</b>Rythme des manches, prise de risque, rattrapage</li>
+                            <li><b>Organisation</b>Cahier des charges, priorités, versions</li>
+                            <li><b>Expérience joueur</b>Tutoriels, introductions, lisibilité sur téléphone</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="g-h3">Développement</h3>
+                        <ul>
+                            <li><b>Roblox Studio</b>Mon moteur principal, jusqu'à la publication</li>
+                            <li><b>Projets indépendants</b>Menés seul, du concept aux mises à jour</li>
+                            <li><b>Tests et améliorations</b>Ordinateur et simulateur de téléphone</li>
+                            <li><b>Résolution de problèmes</b>Des exemples détaillés dans chaque fiche</li>
+                            <li><b>Blender</b>Modèles et décors, générés par scripts</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="g-next">
+                    <h3>Ce que je veux apprendre ensuite</h3>
+                    <p><strong>Unity</strong>, en m'appuyant sur le C# pratiqué pendant mon BTS, puis <strong>Unreal Engine</strong>. Ce sont des objectifs d'apprentissage : je n'ai pas encore de projet à y montrer.</p>
                 </div>
             </div>
         </div>
-    </section>
-
-    <section class="x-section" style="padding-top:0;padding-bottom:20px">
-        <div class="x-wrap">
-            <div class="x-final" data-reveal="zoom">
-                <span class="x-eyebrow">Et en entreprise ?</span>
-                <h2>La même méthode, <span class="x-grad">pour vos projets</span>.</h2>
-                <p class="x-lead" style="max-width:620px;margin-inline:auto">Automatiser une tâche répétitive, documenter, prototyper vite, tester mieux : ce que je fais pour mes jeux, je peux le faire dans votre équipe.</p>
-                <div class="x-cta" style="margin-top:28px">
-                    <a href="contact.html" class="btn btn-primary btn-lg" data-magnet><i class="fas fa-paper-plane"></i> Me contacter</a>
-                    <a href="cv.html" class="btn btn-outline-light btn-lg" data-magnet><i class="fas fa-file-lines"></i> Voir mes CV</a>
+        <div class="g-block" id="methode">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">Ma méthode, étape par étape</h2>
+                <div class="g-prose">
+                    <ol class="g-rows">
+                        <li><strong class="k">Chercher une idée</strong><span class="v">Observer ce qui plaît, noter une envie, garder celle qui tient en une phrase.</span></li>
+                        <li><strong class="k">Concevoir le concept</strong><span class="v">Écrire un cahier des charges court : ambiance, règles, ce que le jeu n'est pas.</span></li>
+                        <li><strong class="k">Définir les mécaniques</strong><span class="v">Choisir l'action principale, puis ce qui la rend risquée ou gratifiante.</span></li>
+                        <li><strong class="k">Programmer</strong><span class="v">Construire d'abord la boucle de jeu complète, même sans décor.</span></li>
+                        <li><strong class="k">Créer interfaces et fonctionnalités</strong><span class="v">Menus, boutique, quêtes, sons et séquences d'introduction.</span></li>
+                        <li><strong class="k">Tester</strong><span class="v">Jouer des parties entières, sur ordinateur et dans le simulateur de téléphone.</span></li>
+                        <li><strong class="k">Corriger</strong><span class="v">Chercher la cause avant de modifier, puis rejouer la même situation.</span></li>
+                        <li><strong class="k">Publier</strong><span class="v">Page du jeu, images, traductions, mise en ligne.</span></li>
+                        <li><strong class="k">Améliorer</strong><span class="v">Lire les retours et les chiffres, puis préparer la version suivante.</span></li>
+                    </ol>
                 </div>
             </div>
         </div>
-    </section>
+        <div class="g-block" id="ia">
+            <div class="x-wrap">
+                <h2 class="g-h2">La place de l'intelligence artificielle</h2>
+                <p class="g-lead">J'utilise l'IA comme un outil d'assistance, et je le dis. Une part importante du code est générée à partir de mes consignes ; les choix techniques et créatifs restent les miens.</p>
+                <div class="g-three">
+                    <div>
+                        <h3 class="g-h3">Je décide</h3>
+                        <ul><li>Le concept et les règles</li><li>La direction artistique</li><li>L'équilibrage et les priorités</li><li>Ce qui est publié</li></ul>
+                    </div>
+                    <div>
+                        <h3 class="g-h3">L'IA m'assiste</h3>
+                        <ul><li>Écrire et corriger du code</li><li>Chercher la cause d'un bug</li><li>Produire des modèles par scripts Blender</li><li>Traduire et illustrer</li></ul>
+                    </div>
+                    <div>
+                        <h3 class="g-h3">Je contrôle</h3>
+                        <ul><li>En jouant chaque nouveauté</li><li>En mesurant avant et après</li><li>En faisant relire les points sensibles</li><li>En refusant ce qui ne convient pas</li></ul>
+                    </div>
+                </div>
+                <div style="margin-top:56px">
+                    <dl class="g-rows">
+                        <div><dt>Agents de développement</dt><dd>Claude Code au quotidien, ChatGPT pour les premières ébauches. Chaque projet a ses règles écrites et sa mémoire.</dd></div>
+                        <div><dt>Serveurs MCP</dt><dd>Sept serveurs installés pour relier l'IA à mes logiciels : Roblox Studio, Blender, Blockbench, voix, vidéo.</dd></div>
+                        <div><dt>Skills sur mesure</dt><dd>Des procédures réutilisables que je fais évoluer : caméra d'introduction, création de boss, miniatures.</dd></div>
+                        <div><dt>Travail à plusieurs agents</dt><dd>Répartir des tâches indépendantes, faire relire par un second agent, comparer plusieurs avis.</dd></div>
+                        <div><dt>IA en local</dt><dd>Génération de vidéo et de voix sur ma propre carte graphique.</dd></div>
+                        <div><dt>Automatisation</dt><dd>Scripts qui envoient les modèles, créent les produits et poussent les traductions, avec une clé d'accès gardée hors du code.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="g-block" id="preuves">
+            <div class="x-wrap">
+                <h2 class="g-h2">Preuves de réalisation</h2>
+                <p class="g-lead">Tout ce qui suit se vérifie : les jeux sont ouverts au public et les chiffres viennent de leurs pages Roblox.</p>
+                <div class="g-scroll" tabindex="0" role="region" aria-label="Tableau des preuves de réalisation">
+                    <table class="g-table">
+                        <thead><tr><th scope="col">Jeu</th><th scope="col">Créé le</th><th scope="col">Visites</th><th scope="col">Favoris</th><th scope="col">Dans la fiche</th><th scope="col">Jeu en ligne</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row"><a href="jeu-crown-rush.html">Crown Rush</a></th><td class="n">26/11/2026</td><td class="n">5&#8239;235</td><td class="n">90</td><td>2 vidéos, 13 captures, code, 4 difficultés, historique</td><td><a href="https://www.roblox.com/games/119534908897135/CROWN-RUSH" target="_blank" rel="noopener">Ouvrir</a></td></tr>
+                            <tr><th scope="row"><a href="jeu-steal-a-wand.html">Steal a Wand</a></th><td class="n">07/10/2026</td><td class="n">360</td><td class="n">5</td><td>1 vidéo, 9 visuels, code, 2 difficultés, historique</td><td><a href="https://www.roblox.com/games/92928166589617/steal-a-wand" target="_blank" rel="noopener">Ouvrir</a></td></tr>
+                            <tr><th scope="row"><a href="jeu-police-vs-manifestant.html">Police VS Manifestant</a></th><td class="n">11/10/2026</td><td class="n">2&#8239;320</td><td class="n">11</td><td>1 vidéo, 6 captures, code, 3 difficultés, historique</td><td><a href="https://www.roblox.com/games/101390637805396/Police-VS-Manifestant" target="_blank" rel="noopener">Ouvrir</a></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="g-note">Chiffres publics relevés sur Roblox le 17 décembre 2026. Ils évoluent chaque jour : la page Roblox de chaque jeu fait foi.</p>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">D'un projet au suivant</h2>
+                <div class="g-prose">
+                    <p>Trois projets en dix semaines, chacun construit sur les leçons du précédent.</p>
+                    <dl class="g-rows">
+                        <div><dt>Steal a Wand</dt><dd>Octobre 2026. Apprendre à animer des créatures crédibles, et accepter de refaire toute la direction artistique quand elle manque de personnalité.</dd></div>
+                        <div><dt>Police VS Manifestant</dt><dd>Octobre 2026. Passer à l'échelle : 50 participants, des équipes, des véhicules et une ville entière.</dd></div>
+                        <div><dt>Crown Rush</dt><dd>Novembre 2026. Concentrer l'effort sur une idée simple, soigner l'accueil des joueurs, la stabilité et les mises à jour régulières.</dd></div>
+                    </dl>
+                    <p style="margin-top:26px">Je cherche aujourd'hui à faire grandir ces projets et à progresser au contact de professionnels, de partenaires et de structures qui accompagnent la création de jeux.</p>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-end">
+                <h2 class="g-h2">Parler d'un projet</h2>
+                <div class="g-actions">
+                    <a class="btn btn-primary btn-lg" href="contact.html">Me contacter</a>
+                    <a class="btn btn-outline-light btn-lg" href="cv.html">Voir mes CV</a>
+                </div>
+            </div>
+        </div>
+    </main>
 
     <!--FOOT-->
     <footer class="footer">
@@ -326,9 +245,10 @@
                     <h4>Navigation</h4>
                     <ul>
                         <li><a href="index.html">Accueil</a></li>
-                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="jeux.html">Jeux vidéo</a></li>
                         <li><a href="projets.html">Projets</a></li>
-                        <li><a href="jeux.html">Jeux &amp; IA</a></li>
+                        <li><a href="experiencePro.html">Expériences</a></li>
+                        <li><a href="cv.html">CV</a></li>
                         <li><a href="veille.html">Veille</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
@@ -348,7 +268,8 @@
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
-    <script src="site.js?v=clair1" defer></script>
+    <script src="site.js?v=jeux1" defer></script>
+    <script src="jeux.js?v=jeux1" defer></script>
     <!--/FOOT-->
 </body>
 </html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Police VS Manifestant - Portfolio Fahel Brik-Kettou</title>
+    <meta name="description" content="Police VS Manifestant, jeu d'équipes sur Roblox dans un Paris stylisé : concept, objectifs, systèmes, difficultés techniques et code.">
+    <meta name="author" content="Fahel Brik-Kettou">
+    <meta name="theme-color" content="#f6f3ec">
+    <meta property="og:site_name" content="Portfolio - Fahel Brik-Kettou">
+    <meta property="og:title" content="Police VS Manifestant - Portfolio Fahel Brik-Kettou">
+    <meta property="og:description" content="Police VS Manifestant, jeu d'équipes sur Roblox dans un Paris stylisé : concept, objectifs, systèmes, difficultés techniques et code.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://fahel94200.github.io/Portfolio/jeux/police-vs-manifestant/partage.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Police VS Manifestant - Portfolio Fahel Brik-Kettou">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.css?v=jeux1">
+    <link rel="stylesheet" href="jeux.css?v=jeux1">
+    <script>document.documentElement.className+=" js";</script>
+</head>
+<body>
+    <!--NAV-->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-terminal"></i> Fahel Brik-Kettou</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Ouvrir le menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="jeux.html">Jeux vidéo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experiencePro.html">Expériences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
+                    <li class="nav-item"><a class="nav-link" href="veille.html">Veille</a></li>
+                    <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--/NAV-->
+
+    <main class="g-page">
+        <header class="x-wrap">
+            <a class="g-back" href="jeux.html">Mes créations vidéoludiques</a>
+            <h1 class="g-title mid">Police VS Manifestant</h1>
+            <div class="g-top">
+                <p class="g-lead">Deux équipes s'affrontent pour une place de Paris tenue secrète. Jusqu'à 25 contre 25, joueurs et bots confondus.</p>
+                <div class="g-actions">
+                    <a class="btn btn-primary btn-lg" href="https://www.roblox.com/games/101390637805396/Police-VS-Manifestant" target="_blank" rel="noopener">Jouer sur Roblox</a>
+                    <a class="btn btn-outline-light btn-lg" href="#video">Voir la vidéo</a>
+                </div>
+            </div>
+        </header>
+        <figure class="g-banner g-wide">
+            <img src="jeux/police-vs-manifestant/bastille.webp" srcset="jeux/police-vs-manifestant/bastille-800.webp 800w, jeux/police-vs-manifestant/bastille.webp 1600w" sizes="94vw" width="1600" height="715" alt="La colonne de la Bastille dans un Paris stylisé en 3D" fetchpriority="high">
+            <figcaption class="g-cap">La place de la Bastille, un des cinq objectifs possibles. Capture en jeu.</figcaption>
+        </figure>
+        <div class="g-block">
+            <div class="x-wrap">
+                <dl class="g-figures">
+                    <div><dt>visites sur Roblox</dt><dd>2&#8239;320</dd></div>
+                    <div><dt>places par serveur</dt><dd>50</dd></div>
+                    <div><dt>objectifs dans Paris</dt><dd>5</dd></div>
+                    <div><dt>minutes par manche</dt><dd>12</dd></div>
+                </dl>
+                <p class="g-note">Chiffres publics relevés sur Roblox le 17 décembre 2026. Projet créé le 11 octobre 2026.</p>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">Le concept</h2>
+                <div class="g-prose">
+                    <p>Au début de chaque manche, une place est tirée au sort. Seuls les manifestants la connaissent. Les forces de l'ordre l'apprennent par radio, quand un premier manifestant y entre. Tout le jeu naît de cet écart d'information : faut-il foncer, attendre d'être nombreux, ou faire diversion ?</p>
+                    <p>Les deux camps ont chacun leur équipement, leurs véhicules et leur façon de gagner. Aucun véhicule ne peut blesser un personnage.</p>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">L'objectif de chaque camp</h2>
+                <div class="g-prose">
+                    <dl class="g-rows">
+                        <div><dt>Manifestants</dt><dd>Tenir la place trois minutes d'affilée. Si la police conteste la zone, le compteur se met en pause.</dd></div>
+                        <div><dt>Casseurs</dt><dd>Un rôle à part, limité en nombre : forcer les commerces et réunir 10&#8239;000&nbsp;€ de butin.</dd></div>
+                        <div><dt>Forces de l'ordre</dt><dd>Retrouver la place, la reprendre et protéger les commerces jusqu'à la fin de la manche.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">Ce qui a été développé</h2>
+                <div class="g-prose">
+                    <dl class="g-rows">
+                        <div><dt>Manches</dt><dd>Préparation, partie de 12 minutes, fin, et tirage secret de l'objectif.</dd></div>
+                        <div><dt>Combat</dt><dd>Outils propres à chaque camp, bouclier qui protège de face, mise hors jeu puis retour sur place. Touches, dégâts et délais sont décidés par le serveur.</dd></div>
+                        <div><dt>Bots</dt><dd>Ils complètent les équipes, suivent les rues, se regroupent avant d'attaquer et patrouillent.</dd></div>
+                        <div><dt>Véhicules</dt><dd>Vélos, caddies, voitures et fourgons, à plusieurs, avec dérapage et accélération.</dd></div>
+                        <div><dt>Ville</dt><dd>Un Paris condensé : cinq places, la Seine, la tour Eiffel et des immeubles haussmanniens modélisés dans Blender.</dd></div>
+                        <div><dt>Accueil</dt><dd>Cinématique d'introduction, tutoriel, mini-carte et messages radio.</dd></div>
+                        <div><dt>Commandes</dt><dd>Clavier, écran tactile et manette.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="g-block" id="video">
+            <div class="x-wrap">
+                <h2 class="g-h2">En vidéo</h2>
+                <div class="g-videos">
+                    <figure class="g-video">
+                        <video controls preload="none" playsinline width="1280" height="720" poster="jeux/police-vs-manifestant/introduction.webp"><source src="jeux/police-vs-manifestant/introduction.mp4" type="video/mp4">Votre navigateur ne lit pas cette vidéo. <a href="jeux/police-vs-manifestant/introduction.mp4">Télécharger la vidéo</a>.</video>
+                        <figcaption class="g-cap">La cinématique vue par les nouveaux joueurs : un journal télévisé installe la situation avant le choix du camp. 30 secondes.</figcaption>
+                    </figure>
+                    <div class="g-empty"><b>Vidéo de partie à venir</b><p>Cet emplacement accueillera un extrait filmé pendant une manche, avec de vrais joueurs.</p></div>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap">
+                <h2 class="g-h2">Difficultés rencontrées</h2>
+                <div class="g-cases">
+                    <article class="g-case">
+                        <h3>Une conduite par à-coups</h3>
+                        <div><h4>Le problème</h4><p>Le serveur calculait la conduite à partir des touches du joueur. Chaque image demandait un aller-retour réseau et la voiture avançait par saccades.</p></div>
+                        <div><h4>La solution</h4><p>La conduite est calculée sur l'appareil du conducteur. Le serveur garde la main sur les bots et les règles.</p></div>
+                        <div><h4>Le résultat</h4><p>Cinq secondes de zigzag à pleine vitesse sans image figée, dans Roblox Studio.</p></div>
+                    </article>
+                    <article class="g-case">
+                        <h3>Des bots qui perdaient toujours</h3>
+                        <div><h4>Le problème</h4><p>Les manifestants arrivaient un par un et se faisaient arrêter : aucune capture en douze minutes.</p></div>
+                        <div><h4>La solution</h4><p>Ils se rejoignent d'abord à un point de ralliement, puis entrent ensemble.</p></div>
+                        <div><h4>Le résultat</h4><p>Jusqu'à 24 manifestants dans la zone, et une capture réellement disputée.</p></div>
+                    </article>
+                    <article class="g-case">
+                        <h3>Des véhicules coincés contre les monuments</h3>
+                        <div><h4>Le problème</h4><p>Les trajets traversaient les socles. Un fourgon pouvait rester bloqué plus d'une minute.</p></div>
+                        <div><h4>La solution</h4><p>Les rues contournent désormais les monuments, et un conducteur coincé descend et finit à pied.</p></div>
+                        <div><h4>Le résultat</h4><p>Sur la dernière manche testée avec 49 bots, aucun véhicule bloqué plus de dix secondes.</p></div>
+                    </article>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">Extrait de code</h2>
+                <div class="g-prose">
+                    <p>Le cœur de la règle, en Luau : à chaque instant, le serveur compte les présents dans la zone et décide qui progresse. Les deux camps suivent la même logique.</p>
+                    <figure class="g-code"><pre tabindex="0"><code>if red &gt; 0 and blue == 0 then
+	progress += dt
+	state = "Capture"
+elseif blue &gt; 0 and red == 0 and intel then
+	<span class="c">-- après l'alerte radio, la police peut gagner en tenant la zone</span>
+	blueProgress += dt
+	state = "Contrôle police"
+elseif red &gt; 0 then
+	<span class="c">-- les deux camps sont présents : tout est en pause</span>
+	state = "Contesté"
+else
+	state = blue &gt; 0 and "Défendu" or "Libre"
+end
+<span class="c">-- plus personne d'un camp dans la zone : son compteur repart de zéro</span>
+if red == 0 then progress = 0 end
+if blue == 0 then blueProgress = 0 end</code></pre></figure>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap">
+                <h2 class="g-h2">Captures</h2>
+                <div class="g-gallery">
+                    <figure class="l"><a href="jeux/police-vs-manifestant/base-cortege.webp" data-zoom="Le point de départ du cortège"><img src="jeux/police-vs-manifestant/base-cortege.webp" srcset="jeux/police-vs-manifestant/base-cortege-800.webp 800w, jeux/police-vs-manifestant/base-cortege.webp 1600w" sizes="(max-width: 640px) 94vw, 33vw" width="1600" height="715" alt="Place avec ballons et banderole « Tous ensemble »" loading="lazy" decoding="async"></a><figcaption>Le point de départ du cortège</figcaption></figure>
+                    <figure class="l"><a href="jeux/police-vs-manifestant/base-police.webp" data-zoom="Le quartier général des forces de l'ordre"><img src="jeux/police-vs-manifestant/base-police.webp" srcset="jeux/police-vs-manifestant/base-police-800.webp 800w, jeux/police-vs-manifestant/base-police.webp 1600w" sizes="(max-width: 640px) 94vw, 33vw" width="1600" height="715" alt="Esplanade bleue marquée « Forces de l'ordre »" loading="lazy" decoding="async"></a><figcaption>Le quartier général des forces de l'ordre</figcaption></figure>
+                    <figure><a href="jeux/police-vs-manifestant/manifestant.webp" data-zoom="Côté manifestants : la pancarte se personnalise"><img src="jeux/police-vs-manifestant/manifestant.webp" srcset="jeux/police-vs-manifestant/manifestant-800.webp 800w, jeux/police-vs-manifestant/manifestant.webp 1600w" sizes="(max-width: 640px) 94vw, 33vw" width="1600" height="715" alt="Un personnage en gilet jaune tient une pancarte" loading="lazy" decoding="async"></a><figcaption>Côté manifestants : la pancarte se personnalise</figcaption></figure>
+                    <figure><a href="jeux/police-vs-manifestant/alerte.webp" data-zoom="Côté police : une alerte radio localise un commerce"><img src="jeux/police-vs-manifestant/alerte.webp" srcset="jeux/police-vs-manifestant/alerte-800.webp 800w, jeux/police-vs-manifestant/alerte.webp 1600w" sizes="(max-width: 640px) 94vw, 33vw" width="1600" height="715" alt="Une alerte signale un commerce forcé" loading="lazy" decoding="async"></a><figcaption>Côté police : une alerte radio localise un commerce</figcaption></figure>
+                    <figure><a href="jeux/police-vs-manifestant/choix-role.webp" data-zoom="Le choix du camp"><img src="jeux/police-vs-manifestant/choix-role.webp" srcset="jeux/police-vs-manifestant/choix-role-800.webp 800w, jeux/police-vs-manifestant/choix-role.webp 1306w" sizes="(max-width: 640px) 94vw, 33vw" width="1306" height="735" alt="Écran de choix entre les deux camps" loading="lazy" decoding="async"></a><figcaption>Le choix du camp</figcaption></figure>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">Mon rôle</h2>
+                <div class="g-prose">
+                    <p>Je mène ce projet seul, avec des outils d'intelligence artificielle comme assistance.</p>
+                    <dl class="g-rows">
+                        <div><dt>Ce que je décide</dt><dd>L'idée, les règles, l'équilibrage, la direction artistique, les priorités et ce qui est publié ou non.</dd></div>
+                        <div><dt>Ce que l'IA produit sous ma direction</dt><dd>Une part importante du code Luau, les scripts Blender, des corrections, des traductions et les illustrations promotionnelles.</dd></div>
+                        <div><dt>Ce que je vérifie</dt><dd>Je joue, je relève les défauts, je fais corriger et je retouche les réglages jusqu'à ce que le résultat corresponde à l'intention.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">Historique</h2>
+                <div class="g-prose">
+                    <dl class="g-rows">
+                        <div><dt>11 octobre 2026</dt><dd>Création du projet.</dd></div>
+                        <div><dt>Fin novembre</dt><dd>Bases des deux camps, tutoriel, cinématique, interface téléphone et prise en charge de la manette.</dd></div>
+                        <div><dt>28 novembre</dt><dd>Dernière mise à jour publiée.</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-split">
+                <h2 class="g-h2">Retours des joueurs</h2>
+                <div class="g-prose">
+                    <div class="g-empty"><b>Emplacement réservé</b><p>Aucun avis n'est reproduit ici pour le moment. Les retours seront ajoutés avec leur date et leur source.</p></div>
+                </div>
+            </div>
+        </div>
+        <div class="g-block">
+            <div class="x-wrap g-end">
+                <h2 class="g-h2">Jouer à Police VS Manifestant</h2>
+                <div class="g-actions">
+                    <a class="btn btn-primary btn-lg" href="https://www.roblox.com/games/101390637805396/Police-VS-Manifestant" target="_blank" rel="noopener">Ouvrir sur Roblox</a>
+                    <a class="btn btn-outline-light btn-lg" href="jeu-crown-rush.html">Projet suivant : Crown Rush</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!--FOOT-->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3><i class="fas fa-terminal"></i> Fahel Brik-Kettou</h3>
+                    <p>Développeur web &amp; applicatif · créateur de jeux · IA</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="jeux.html">Jeux vidéo</a></li>
+                        <li><a href="projets.html">Projets</a></li>
+                        <li><a href="experiencePro.html">Expériences</a></li>
+                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="veille.html">Veille</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> f.brik94200@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Ivry-sur-Seine, 94200</p>
+                    <p><i class="fab fa-github"></i> <a href="https://github.com/fahel94200" target="_blank" rel="noopener">github.com/fahel94200</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Fahel Brik-Kettou - Tous droits réservés</p>
+                <p class="footer-tech">Réalisé en HTML, CSS, JavaScript (Canvas, animations natives) et Bootstrap · conçu avec l'IA (Claude Code) · hébergé sur GitHub Pages</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="site.js?v=jeux1" defer></script>
+    <script src="jeux.js?v=jeux1" defer></script>
+    <!--/FOOT-->
+</body>
+</html>
