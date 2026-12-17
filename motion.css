@@ -69,14 +69,19 @@
     transition: clip-path 0.6s var(--m-out) !important;
 }
 .btn.m-ink::before, .x-link.m-ink::before, .sidebar .back-link.m-ink::before, .meta-cta.m-ink::before, .social-btn.m-ink::before,
-.btn:focus-visible::before, .x-link:focus-visible::before { clip-path: circle(var(--r, 420px) at var(--x, 50%) var(--y, 50%)); }
+:is(.btn, .x-link, .social-btn, .back-link, .meta-cta):focus-visible::before { clip-path: circle(var(--r, 420px) at var(--x, 50%) var(--y, 50%)); }
 /* Le fond d'origine reste en dessous pendant que l'encre avance */
 .btn.btn-primary:hover, .btn.btn-download:hover, .btn.btn-submit:hover, .cta-section .btn.btn-light:hover,
 .project-meta .meta-item.meta-cta:hover, .sidebar a.back-link:hover, .main-content .btn:hover { background: var(--m-sapin) !important; }
 .btn.btn-outline-primary:hover, .btn.btn-outline-light:hover, .btn.btn-light:hover, .btn.btn-outline-secondary:hover,
 a.x-link:hover, a.social-btn:hover { background: transparent !important; }
-.btn.m-ink, .x-link.m-ink, .social-btn.m-ink, .btn:focus-visible { color: var(--m-papier) !important; border-color: var(--m-encre) !important; }
-.x-link.m-ink i, .social-btn.m-ink i, .btn.m-ink i { color: var(--m-papier) !important; }
+/* Couleur du texte : elle dépend de l'encre, jamais du survol. Sur téléphone le survol reste
+   collé après un appui. :not(#_) rend ces règles plus fortes que tout style de page. */
+:is(.btn, .x-link, .social-btn, .back-link, .meta-cta):not(#_) { color: var(--m-papier) !important; }
+:is(.x-link, .social-btn, .btn-outline-primary, .btn-outline-light, .btn-light, .btn-secondary, .btn-outline-secondary, .btn-outline-dark):not(#_) { color: var(--m-encre) !important; }
+:is(.cta-section .btn-light, .main-content .btn):not(#_) { color: var(--m-papier) !important; }
+:is(.btn, .x-link, .social-btn, .back-link, .meta-cta):is(.m-ink, :focus-visible):not(#_) { color: var(--m-papier) !important; border-color: var(--m-encre) !important; }
+:is(.btn, .x-link, .social-btn, .back-link, .meta-cta):not(#_) :is(i, span, svg) { color: inherit !important; }
 .btn:active, .x-link:active, .meta-cta:active, .social-btn:active { scale: 0.96; transition-duration: 0.35s, 0.35s, 0.12s !important; }
 /* La flèche sort d'un côté et revient de l'autre */
 .x-link i { overflow: visible; }

@@ -735,7 +735,7 @@ img.capped { background: transparent !important; }
    ===================================================================== */
 :root {
     --paper: #f6f3ec; --bg: #f6f3ec; --bg-2: #efebe1; --surface: #fbf9f4; --surface-2: #f1ede3;
-    --ink: #17191c; --text: #17191c; --soft: #50545b; --muted: #50545b; --dim: #868a90;
+    --ink: #17191c; --text: #17191c; --soft: #50545b; --muted: #50545b; --dim: #6b6f76;
     --line: #dcd6c8; --line-strong: #c4bdac;
     --accent: #1f4d3a; --accent-ink: #f6f3ec;
     --cyan: #1f4d3a; --violet: #1f4d3a; --pink: #1f4d3a; --amber: #1f4d3a; --green: #1f4d3a;
@@ -912,3 +912,7 @@ span[style*="gradient"] { background: transparent !important; background-image: 
 .social-btn, .back-to-veille { background: transparent !important; background-image: none !important; border: 1px solid var(--ink) !important; color: var(--ink) !important; border-radius: 4px !important; box-shadow: none !important; }
 .social-btn:hover, .back-to-veille:hover { background: var(--ink) !important; color: var(--paper) !important; transform: none !important; }
 .social-btn i, .back-to-veille i { color: inherit !important; }
+
+/* Étiquette « Stage professionnel » : texte lisible sur fond clair */
+.project-badge { background: transparent !important; border: 1px solid var(--line-strong) !important; border-radius: 3px !important; backdrop-filter: none !important; }
+.project-badge, .project-badge * { color: var(--soft) !important; }

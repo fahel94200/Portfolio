@@ -101,7 +101,7 @@ img { border-radius: 14px; max-width: 100%; }
 
 /* ---------- Version claire ---------- */
 :root { --primary: #1f4d3a; --secondary: #1f4d3a; --accent: #1f4d3a; --success: #1f4d3a; --warning: #1f4d3a; --danger: #1f4d3a; --dark: #17191c; --light: #f6f3ec;
-  --paper: #f6f3ec; --bg: #f6f3ec; --surface: #fbf9f4; --line: #dcd6c8; --line-strong: #c4bdac; --text: #17191c; --ink: #17191c; --muted: #50545b; --soft: #50545b; --dim: #868a90;
+  --paper: #f6f3ec; --bg: #f6f3ec; --surface: #fbf9f4; --line: #dcd6c8; --line-strong: #c4bdac; --text: #17191c; --ink: #17191c; --muted: #50545b; --soft: #50545b; --dim: #6b6f76;
   --cyan: #1f4d3a; --violet: #1f4d3a; --accent-ink: #f6f3ec; --grad: linear-gradient(#1f4d3a, #1f4d3a); color-scheme: light; }
 body { font-family: "IBM Plex Sans", "Segoe UI", Arial, sans-serif !important; }
 body::before { display: none !important; }
