@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "jeux": {
-    "crown-rush": { "nom": "Crown Rush", "placeId": 119534908897135, "visites": 8628, "favoris": 124 },
+    "crown-rush": { "nom": "Crown Rush", "placeId": 119534908897135, "visites": 9555, "favoris": 131 },
     "steal-a-wand": { "nom": "Steal a Wand", "placeId": 92928166589617, "visites": 360, "favoris": 5 },
-    "police-vs-manifestant": { "nom": "Police VS Manifestant", "placeId": 101390637805396, "visites": 2333, "favoris": 11 },
+    "police-vs-manifestant": { "nom": "Police VS Manifestant", "placeId": 101390637805396, "visites": 2340, "favoris": 11 },
     "catch-a-flower": { "nom": "Catch a Flower", "placeId": 113361359921280, "visites": 105, "favoris": 1 },
     "spotter": { "nom": "Spotter & The 7 Differences", "placeId": 134124625453224, "visites": 16, "favoris": 0 }
   }
