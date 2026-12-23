@@ -58,7 +58,9 @@
 /* ---------- 2. Boutons ---------- */
 .btn, .x-link, .sidebar .back-link, .meta-cta, .social-btn {
     position: relative; overflow: hidden; isolation: isolate;
-    translate: var(--mx, 0px) var(--my, 0px);
+    /* Variables propres aux boutons : la carte qui les contient utilise --mx / --my pour son halo */
+    --m-bx: 0px; --m-by: 0px;
+    translate: var(--m-bx) var(--m-by);
     transition: color 0.35s ease, border-color 0.35s ease, scale 0.5s var(--m-out) !important;
 }
 /* La goutte d'encre, posée là où la souris entre */

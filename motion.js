@@ -16,7 +16,7 @@
         }
         if (fine) {
             b.addEventListener('pointerenter', function (e) { at(e); b.offsetWidth; b.classList.add('m-ink'); });
-            b.addEventListener('pointerleave', function (e) { at(e); b.classList.remove('m-ink'); b.style.setProperty('--mx', '0px'); b.style.setProperty('--my', '0px'); });
+            b.addEventListener('pointerleave', function (e) { at(e); b.classList.remove('m-ink'); b.style.setProperty('--m-bx', '0px'); b.style.setProperty('--m-by', '0px'); });
         } else {
             b.addEventListener('pointerdown', function (e) { at(e); b.offsetWidth; b.classList.add('m-ink'); });
             ['pointerup', 'pointercancel'].forEach(function (t) { b.addEventListener(t, function () { setTimeout(function () { b.classList.remove('m-ink'); }, 420); }); });
@@ -28,7 +28,7 @@
         var tx = 0, ty = 0, x = 0, y = 0, run = false;
         function step() {
             x += (tx - x) * 0.16; y += (ty - y) * 0.16;
-            b.style.setProperty('--mx', x.toFixed(2) + 'px'); b.style.setProperty('--my', y.toFixed(2) + 'px');
+            b.style.setProperty('--m-bx', x.toFixed(2) + 'px'); b.style.setProperty('--m-by', y.toFixed(2) + 'px');
             if (Math.abs(tx - x) + Math.abs(ty - y) > 0.05) requestAnimationFrame(step); else run = false;
         }
         function go() { if (!run) { run = true; requestAnimationFrame(step); } }
