@@ -24,28 +24,28 @@ Pour convertir en WebP : https://squoosh.app (qualité 80).
 5. Supprimer la ligne `<meta name="robots" content="noindex">`.
 6. Supprimer les blocs inutiles : chaque bloc commence par `<div class="g-block">`.
 
-## 3. L'ajouter à la page « Mes créations vidéoludiques »
+## 3. L'ajouter à la page « Projets personnels »
 
-Dans `jeux.html`, chercher la carte de Steal a Wand (`<a class="g-card g-solo"`, jusqu'à son `</a>`) et coller ce bloc juste après :
+Le site est centré sur le BTS : les jeux restent discrets. Dans `jeux.html`, section « Les jeux, en bref », deux possibilités.
+
+Pour un jeu qui a sa fiche, ajouter une carte dans `<div class="g-pair">` (les cartes se rangent deux par deux) :
 
 ```html
-<div class="g-pair">
 <a class="g-card" href="jeu-nom-du-jeu.html">
     <span class="g-shot"><img src="jeux/nom-du-jeu/banniere.webp" width="1600" height="780" alt="Décrire l'image" loading="lazy"></span>
     <h3>Nom du jeu</h3>
-    <p>Le jeu en deux phrases.</p>
+    <p>Le jeu en une phrase.</p>
     <p class="g-meta"><span data-stat="nom-du-jeu.visites">0</span> visites au <span data-stat-date>JOUR MOIS ANNÉE</span></p>
-    <span class="g-more">Voir la fiche</span>
 </a>
-</div>
 ```
 
-Les cartes se rangent deux par deux : mettre la suivante dans le même `<div class="g-pair">`. Pour un jeu plus discret, ajouter seulement une ligne dans la liste « Autres projets ». Pour l'accueil, faire la même chose dans `index.html`.
+Pour un jeu sans fiche, ajouter seulement une ligne dans la petite liste qui suit (`<dl class="e-skills e-mini">`) :
 
-Penser aussi à :
+```html
+<div><dt>Nom du jeu</dt><dd>Le genre. Publié, <span data-stat="nom-du-jeu.visites">0</span> visites.</dd></div>
+```
 
-- ajouter une ligne dans le tableau « Preuves de réalisation » (`<table class="g-table">`) ;
-- retirer le jeu de la liste « Autres projets » s'il y était.
+L'accueil (`index.html`) ne montre pas les jeux un par un : rien à y changer.
 
 ## 4. Suivre les chiffres du nouveau jeu
 

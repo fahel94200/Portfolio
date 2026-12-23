@@ -3,33 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mes créations vidéoludiques - Fahel Brik-Kettou</title>
-    <meta name="description" content="Fahel Brik-Kettou, développeur indépendant de jeux vidéo : Crown Rush et Steal a Wand. Fiches détaillées, compétences, méthode et preuves.">
+    <meta name="description" content="Mes projets personnels : des jeux multijoueurs sur Roblox, et surtout ce qu'ils m'ont appris (client et serveur, sécurité, données, tests, publication, travail avec l'IA).">
     <meta name="author" content="Fahel Brik-Kettou">
     <meta name="theme-color" content="#f6f3ec">
-    <meta property="og:site_name" content="Portfolio - Fahel Brik-Kettou">
-    <meta property="og:title" content="Mes créations vidéoludiques - Fahel Brik-Kettou">
-    <meta property="og:description" content="Fahel Brik-Kettou, développeur indépendant de jeux vidéo : Crown Rush et Steal a Wand. Fiches détaillées, compétences, méthode et preuves.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://fahel94200.github.io/Portfolio/jeux/crown-rush/partage.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mes créations vidéoludiques - Fahel Brik-Kettou">
-
+    <title>Projets personnels - Fahel Brik-Kettou</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta property="og:site_name" content="Portfolio - Fahel Brik-Kettou">
+    <meta property="og:title" content="Portfolio - Fahel Brik-Kettou">
+    <meta property="og:description" content="Développeur web et applicatif, titulaire du BTS SIO option SLAM. Projets BTS, stage, veille et compétences.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://fahel94200.github.io/Portfolio/partage.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Portfolio - Fahel Brik-Kettou">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="theme.css?v=jeux2">
-    <link rel="stylesheet" href="jeux.css?v=jeux5">
+    <link rel="stylesheet" href="theme.css?v=bts1">
+    <link rel="stylesheet" href="jeux.css?v=jeux6">
+    <link rel="stylesheet" href="pages.css?v=1">
     <script>document.documentElement.className+=" js";</script>
-    <link rel="stylesheet" href="motion.css?v=6">
-    <script src="motion-nav.js?v=4"></script>
+    <link rel="stylesheet" href="motion.css?v=7">
+    <script src="motion-nav.js?v=5"></script>
     <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script>
 </head>
-<body>
+<body class="e-page">
     <!--NAV-->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
@@ -39,12 +40,12 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="jeux.html">Jeux vidéo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bts.html">BTS SIO</a></li>
                     <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
-                    <li class="nav-item"><a class="nav-link" href="experiencePro.html">Expériences</a></li>
-                    <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experiencePro.html">Stage</a></li>
                     <li class="nav-item"><a class="nav-link" href="veille.html">Veille</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="jeux.html">Projets perso</a></li>
                     <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
                 </ul>
             </div>
@@ -52,181 +53,107 @@
     </nav>
     <!--/NAV-->
 
-    <main class="g-page">
-        <header class="x-wrap">
-            <h1 class="g-title mid">Mes créations vidéoludiques</h1>
-            <div class="g-top">
-                <p class="g-lead">Je suis développeur indépendant. Je conçois mes jeux seul, de l'idée à la publication, et j'apprends à chaque projet.</p>
-                <p class="g-lead" style="font-size:1.02rem;color:var(--soft)">Titulaire du BTS SIO option SLAM, obtenu en juillet 2026. Autodidacte en développement de jeux, principalement sur Roblox Studio.</p>
+    <!-- ================= EN-TÊTE ================= -->
+    <header class="e-hero e-top">
+        <div class="e-wrap">
+            <p class="e-kicker">En dehors du BTS · depuis 2026</p>
+            <h1 class="e-name"><span class="l"><span>Projets</span></span><span class="l"><span><em>personnels</em></span></span></h1>
+            <p class="e-lead">Sur mon temps libre, je crée seul des jeux multijoueurs sur Roblox. Ce n'est pas le cœur de mon parcours&nbsp;: c'est l'endroit où j'ai mis en pratique, avec de vrais joueurs, ce que le BTS m'a appris.</p>
+            <dl class="e-facts">
+                <div><dt>Jeux publiés</dt><dd>5, sur Roblox</dd></div>
+                <div><dt>Visites cumulées</dt><dd><span data-stat="total">8&#8239;000+</span> au <time data-stat-date>17 décembre 2026</time></dd></div>
+                <div><dt>Langage</dt><dd>Luau, côté client et côté serveur</dd></div>
+                <div><dt>Outils</dt><dd>Roblox Studio, Blender, agents IA</dd></div>
+            </dl>
+        </div>
+    </header>
+
+    <main>
+    <!-- ================= CE QUE J'AI APPRIS ================= -->
+    <section class="e-sec" id="appris">
+        <div class="e-wrap">
+            <div class="e-head">
+                <span class="e-num">01</span>
+                <div>
+                    <h2>Ce que mes jeux m'ont <em>appris</em>.</h2>
+                    <p>Six leçons, et la partie du BTS à laquelle chacune se rattache.</p>
+                </div>
             </div>
-        </header>
-        <div class="g-wide" style="margin-top:clamp(30px,4vw,52px)">
-                <a class="g-feature" href="jeu-crown-rush.html">
-                    <span class="g-shot"><img src="jeux/crown-rush/illustration.webp" srcset="jeux/crown-rush/illustration-800.webp 800w, jeux/crown-rush/illustration.webp 1600w" sizes="94vw" width="1600" height="900" alt="Un joueur se jette vers une couronne dorée au-dessus de la lave" fetchpriority="high"></span>
-                    <span class="g-feature-body">
-                        <span class="g-feature-name x-title" role="heading" aria-level="2">Crown Rush</span>
-                        <span>
-                            <span class="g-lead" style="display:block">Une course multijoueur où le sol est avalé derrière vous. Huit cartes, des bots, et une seule couronne par manche. C'est mon projet principal.</span>
-                            <span class="g-meta" style="display:block;margin-top:14px !important"><span data-stat="crown-rush.visites">5&#8239;235</span> visites et <span data-stat="crown-rush.favoris">90</span> favoris au <span data-stat-date>17 décembre 2026</span></span>
-                            <span class="g-more">Découvrir Crown Rush</span>
-                        </span>
-                    </span>
+            <dl class="e-skills e-lessons">
+                <div><dt>Penser client et serveur</dt><dd>Dans un jeu multijoueur, le serveur décide (achats, dégâts, victoires) et l'écran du joueur ne fait qu'afficher. C'est la même séparation que le MVC de Laravel&nbsp;: la logique d'un côté, l'affichage de l'autre.<small>BTS · bloc 2, conception d'applications</small></dd></div>
+                <div><dt>Ne jamais faire confiance au client</dt><dd>Toute demande d'un joueur est vérifiée par le serveur avant d'être appliquée, pour limiter la triche. Le même réflexe que la validation des formulaires côté serveur.<small>BTS · bloc 3, cybersécurité</small></dd></div>
+                <div><dt>Protéger les données</dt><dd>Les progrès des joueurs sont sauvegardés en ligne. Il faut prévoir les coupures et ne jamais perdre une partie.<small>BTS · bloc 2, gérer les données</small></dd></div>
+                <div><dt>Tester sur chaque appareil</dt><dd>Ordinateur, téléphone, tablette et manette&nbsp;: chaque version est essayée avant d'être publiée.<small>BTS · bloc 1, mettre à disposition un service</small></dd></div>
+                <div><dt>Publier et maintenir</dt><dd>Mettre en ligne, lire les retours des joueurs, corriger, mettre à jour&nbsp;: le cycle de vie complet d'une application.<small>BTS · bloc 1, incidents et demandes d'évolution</small></dd></div>
+                <div><dt>Travailler avec l'IA</dt><dd>Une grande partie de mon code est écrite avec des agents IA, à partir de mes consignes. Je cadre, je relis, je teste et je décide de ce qui est publié.<small>BTS · bloc 1, développement professionnel</small></dd></div>
+            </dl>
+        </div>
+    </section>
+
+    <!-- ================= LES JEUX EN BREF ================= -->
+    <section class="e-sec" id="jeux">
+        <div class="e-wrap">
+            <div class="e-head">
+                <span class="e-num">02</span>
+                <div>
+                    <h2>Les jeux, <em>en bref</em>.</h2>
+                </div>
+            </div>
+            <div class="g-pair" style="margin-top:0">
+                <a class="g-card" href="jeu-crown-rush.html">
+                    <span class="g-shot"><img src="jeux/crown-rush/illustration-800.webp" srcset="jeux/crown-rush/illustration-800.webp 800w, jeux/crown-rush/illustration.webp 1600w" sizes="(max-width: 991px) 92vw, 46vw" width="1600" height="900" alt="Un joueur se jette vers une couronne dorée au-dessus de la lave" loading="lazy" decoding="async"></span>
+                    <h3>Crown Rush</h3>
+                    <p>Une course multijoueur où le sol disparaît derrière les joueurs.</p>
+                    <p class="g-meta"><span data-stat="crown-rush.visites">5&#8239;235</span> visites au <span data-stat-date>17 décembre 2026</span></p>
                 </a>
-        </div>
-        <div class="x-wrap">
-                <a class="g-card g-solo" href="jeu-steal-a-wand.html">
-                    <span class="g-shot"><img src="jeux/steal-a-wand/illustration.webp" srcset="jeux/steal-a-wand/illustration-800.webp 800w, jeux/steal-a-wand/illustration.webp 1600w" sizes="(max-width: 991px) 94vw, 58vw" width="1600" height="900" alt="Un joueur s'enfuit sur un balai avec une baguette dorée, poursuivi par un dragon de lave en briques" loading="lazy" decoding="async"></span>
-                    <span class="g-solo-text">
-                        <span class="g-solo-name" role="heading" aria-level="3">Steal a Wand</span>
-                        <span class="g-lead" style="display:block">Voler la baguette d'un gardien endormi et s'enfuir avant qu'il n'attrape le voleur. Huit territoires, huit créatures animées.</span>
-                        <span class="g-meta" style="display:block;margin-top:14px !important"><span data-stat="steal-a-wand.visites">360</span> visites au <span data-stat-date>17 décembre 2026</span></span>
-                        <span class="g-more">Voir la fiche</span>
-                    </span>
+                <a class="g-card" href="jeu-steal-a-wand.html">
+                    <span class="g-shot"><img src="jeux/steal-a-wand/illustration-800.webp" srcset="jeux/steal-a-wand/illustration-800.webp 800w, jeux/steal-a-wand/illustration.webp 1600w" sizes="(max-width: 991px) 92vw, 46vw" width="1600" height="900" alt="Un joueur s'enfuit sur un balai avec une baguette dorée, poursuivi par un dragon de lave en briques" loading="lazy" decoding="async"></span>
+                    <h3>Steal a Wand</h3>
+                    <p>Voler la baguette d'un gardien endormi et s'enfuir avant qu'il ne se réveille.</p>
+                    <p class="g-meta"><span data-stat="steal-a-wand.visites">360</span> visites au <span data-stat-date>17 décembre 2026</span></p>
                 </a>
+            </div>
+            <dl class="e-skills e-mini">
+                <div><dt>Catch a Flower</dt><dd>Simulateur de jardin. Publié, <span data-stat="catch-a-flower.visites">105</span> visites.</dd></div>
+                <div><dt>Spotter &amp; The 7 Differences</dt><dd>Jeu des sept différences. Publié, <span data-stat="spotter.visites">16</span> visites.</dd></div>
+                <div><dt>Police VS Manifestant</dt><dd>Jeu d'équipes. Publié, <span data-stat="police-vs-manifestant.visites">2&#8239;320</span> visites.</dd></div>
+                <div><dt>Squishy Paradise, Horror Christmas</dt><dd>En développement, pas encore ouverts au public.</dd></div>
+            </dl>
+            <p style="margin:14px 0 0;color:#5f636a;font-size:.9rem">Chiffres publics relevés sur Roblox le <span data-stat-date>17 décembre 2026</span>, mis à jour chaque jour.</p>
         </div>
-        <div class="g-block">
-            <div class="x-wrap g-split">
-                <h2 class="g-h2">Autres projets</h2>
-                <div class="g-prose">
-                    <dl class="g-rows">
-                        <div><dt>Catch a Flower</dt><dd>Simulateur de jardin : attraper des fleurs rares sur une rivière partagée et les planter. Publié, <span data-stat="catch-a-flower.visites">105</span> visites.</dd></div>
-                        <div><dt>Spotter &amp; The 7 Differences</dt><dd>Jeu des sept différences, seul ou à plusieurs. Publié, <span data-stat="spotter.visites">16</span> visites.</dd></div>
-                        <div><dt>Police VS Manifestant</dt><dd>Jeu d'équipes dans un Paris stylisé, avec bots et véhicules. Publié, <span data-stat="police-vs-manifestant.visites">2&#8239;320</span> visites.</dd></div>
-                        <div><dt>Squishy Paradise</dt><dd>Gestion d'une boutique d'objets à collectionner. En développement.</dd></div>
-                        <div><dt>Horror Christmas</dt><dd>Jeu d'horreur coopératif dans un centre commercial, avec un monstre qui chasse au bruit. En développement.</dd></div>
-                        <div><dt>Egg and Monster</dt><dd>Collection de créatures à travers six territoires. Prototype, non publié.</dd></div>
-                    </dl><p class="g-note">Chiffres publics relevés sur Roblox le <span data-stat-date>17 décembre 2026</span>. « En développement » signifie que le jeu n'est pas encore ouvert au public.</p>
+    </section>
+
+    <!-- ================= L'IA ================= -->
+    <section class="e-sec" id="ia">
+        <div class="e-wrap">
+            <div class="e-head">
+                <span class="e-num">03</span>
+                <div>
+                    <h2>L'IA m'assiste, je garde la <em>main</em>.</h2>
+                    <p>J'utilise des agents IA tous les jours (Claude Code, serveurs MCP reliés à mes logiciels), et je le dis. Savoir les cadrer et contrôler leur travail fait partie de mes compétences.</p>
+                </div>
+            </div>
+            <div class="e-pillars">
+                <div class="e-pillar"><span class="k">01</span><h3>Je décide</h3><ul><li>Le besoin, les règles, les priorités</li><li>Les choix techniques et créatifs</li><li>Ce qui est publié</li></ul></div>
+                <div class="e-pillar"><span class="k">02</span><h3>L'IA m'assiste</h3><ul><li>Écrire et corriger du code</li><li>Chercher la cause d'un bug</li><li>Agir dans mes logiciels</li></ul></div>
+                <div class="e-pillar"><span class="k">03</span><h3>Je contrôle</h3><ul><li>Relecture du code</li><li>Essais sur chaque appareil</li><li>Refus de ce qui ne convient pas</li></ul></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= RETOUR AU BTS ================= -->
+    <section class="e-sec" id="suite">
+        <div class="e-wrap e-end">
+            <h2>Le cœur de mon parcours reste le <em>BTS</em>.</h2>
+            <div>
+                <p>Mes projets de formation et mon stage montrent ce que je sais faire en entreprise&nbsp;: applications web, bases de données, sécurité.</p>
+                <div class="e-actions" style="margin-top:0">
+                    <a href="bts.html" class="btn btn-primary btn-lg">Mon BTS SIO</a>
+                    <a href="projets.html" class="btn btn-outline-light btn-lg">Projets BTS</a>
                 </div>
             </div>
         </div>
-        <div class="g-block" id="competences">
-            <div class="x-wrap">
-                <h2 class="g-h2">Ce que je sais faire</h2>
-                <p class="g-lead">Chaque compétence renvoie à quelque chose de visible dans mes jeux.</p>
-                <div class="g-three">
-                    <div>
-                        <h3 class="g-h3">Programmation</h3>
-                        <ul>
-                            <li><b>Lua / Luau</b>Le langage de tous mes jeux Roblox</li>
-                            <li><b>Systèmes de jeu</b>Manches, sauvegarde, économie, bots, véhicules</li>
-                            <li><b>Logique client / serveur</b>Décider où chaque calcul doit avoir lieu</li>
-                            <li><b>Débogage</b>Reproduire, mesurer, corriger, revérifier</li>
-                            <li><b>Optimisation</b>Une conduite devenue fluide en la calculant chez le joueur</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3 class="g-h3">Game design</h3>
-                        <ul>
-                            <li><b>Mécaniques</b>Une règle claire au centre de chaque jeu</li>
-                            <li><b>Gameplay</b>Rythme des manches, prise de risque, rattrapage</li>
-                            <li><b>Organisation</b>Cahier des charges, priorités, versions</li>
-                            <li><b>Expérience joueur</b>Tutoriels, introductions, lisibilité sur téléphone</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3 class="g-h3">Développement</h3>
-                        <ul>
-                            <li><b>Roblox Studio</b>Mon moteur principal, jusqu'à la publication</li>
-                            <li><b>Projets indépendants</b>Menés seul, du concept aux mises à jour</li>
-                            <li><b>Tests et améliorations</b>Ordinateur et simulateur de téléphone</li>
-                            <li><b>Résolution de problèmes</b>Des exemples détaillés dans chaque fiche</li>
-                            <li><b>Blender</b>Modèles et décors, générés par scripts</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="g-next">
-                    <h3>Ce que je veux apprendre ensuite</h3>
-                    <p><strong>Unity</strong>, en m'appuyant sur le C# pratiqué pendant mon BTS, puis <strong>Unreal Engine</strong>. Ce sont des objectifs d'apprentissage : je n'ai pas encore de projet à y montrer.</p>
-                </div>
-            </div>
-        </div>
-        <div class="g-block" id="methode">
-            <div class="x-wrap g-split">
-                <h2 class="g-h2">Ma méthode, étape par étape</h2>
-                <div class="g-prose">
-                    <ol class="g-rows">
-                        <li><strong class="k">Chercher une idée</strong><span class="v">Observer ce qui plaît, noter une envie, garder celle qui tient en une phrase.</span></li>
-                        <li><strong class="k">Concevoir le concept</strong><span class="v">Écrire un cahier des charges court : ambiance, règles, ce que le jeu n'est pas.</span></li>
-                        <li><strong class="k">Définir les mécaniques</strong><span class="v">Choisir l'action principale, puis ce qui la rend risquée ou gratifiante.</span></li>
-                        <li><strong class="k">Programmer</strong><span class="v">Construire d'abord la boucle de jeu complète, même sans décor.</span></li>
-                        <li><strong class="k">Créer interfaces et fonctionnalités</strong><span class="v">Menus, boutique, quêtes, sons et séquences d'introduction.</span></li>
-                        <li><strong class="k">Tester</strong><span class="v">Jouer des parties entières, sur ordinateur et dans le simulateur de téléphone.</span></li>
-                        <li><strong class="k">Corriger</strong><span class="v">Chercher la cause avant de modifier, puis rejouer la même situation.</span></li>
-                        <li><strong class="k">Publier</strong><span class="v">Page du jeu, images, traductions, mise en ligne.</span></li>
-                        <li><strong class="k">Améliorer</strong><span class="v">Lire les retours et les chiffres, puis préparer la version suivante.</span></li>
-                    </ol>
-                </div>
-            </div>
-        </div>
-        <div class="g-block" id="ia">
-            <div class="x-wrap">
-                <h2 class="g-h2">La place de l'intelligence artificielle</h2>
-                <p class="g-lead">J'utilise l'IA comme un outil d'assistance, et je le dis. Une part importante du code est générée à partir de mes consignes ; les choix techniques et créatifs restent les miens.</p>
-                <div class="g-three">
-                    <div>
-                        <h3 class="g-h3">Je décide</h3>
-                        <ul><li>Le concept et les règles</li><li>La direction artistique</li><li>L'équilibrage et les priorités</li><li>Ce qui est publié</li></ul>
-                    </div>
-                    <div>
-                        <h3 class="g-h3">L'IA m'assiste</h3>
-                        <ul><li>Écrire et corriger du code</li><li>Chercher la cause d'un bug</li><li>Produire des modèles par scripts Blender</li><li>Traduire et illustrer</li></ul>
-                    </div>
-                    <div>
-                        <h3 class="g-h3">Je contrôle</h3>
-                        <ul><li>En jouant chaque nouveauté</li><li>En mesurant avant et après</li><li>En faisant relire les points sensibles</li><li>En refusant ce qui ne convient pas</li></ul>
-                    </div>
-                </div>
-                <div style="margin-top:56px">
-                    <dl class="g-rows">
-                        <div><dt>Agents de développement</dt><dd>Claude Code au quotidien, ChatGPT pour les premières ébauches. Chaque projet a ses règles écrites et sa mémoire.</dd></div>
-                        <div><dt>Serveurs MCP</dt><dd>Sept serveurs installés pour relier l'IA à mes logiciels : Roblox Studio, Blender, Blockbench, voix, vidéo.</dd></div>
-                        <div><dt>Skills sur mesure</dt><dd>Des procédures réutilisables que je fais évoluer : caméra d'introduction, création de boss, miniatures.</dd></div>
-                        <div><dt>Travail à plusieurs agents</dt><dd>Répartir des tâches indépendantes, faire relire par un second agent, comparer plusieurs avis.</dd></div>
-                        <div><dt>IA en local</dt><dd>Génération de vidéo et de voix sur ma propre carte graphique.</dd></div>
-                        <div><dt>Automatisation</dt><dd>Scripts qui envoient les modèles, créent les produits et poussent les traductions, avec une clé d'accès gardée hors du code.</dd></div>
-                    </dl>
-                </div>
-            </div>
-        </div>
-        <div class="g-block" id="preuves">
-            <div class="x-wrap">
-                <h2 class="g-h2">Preuves de réalisation</h2>
-                <p class="g-lead">Tout ce qui suit se vérifie : les jeux sont ouverts au public et les chiffres viennent de leurs pages Roblox.</p>
-                <div class="g-scroll" tabindex="0" role="region" aria-label="Tableau des preuves de réalisation">
-                    <table class="g-table">
-                        <thead><tr><th scope="col">Jeu</th><th scope="col">Créé le</th><th scope="col">Visites</th><th scope="col">Favoris</th><th scope="col">Dans la fiche</th><th scope="col">Jeu en ligne</th></tr></thead>
-                        <tbody>
-                            <tr><th scope="row"><a href="jeu-crown-rush.html">Crown Rush</a></th><td class="n">26/11/2026</td><td class="n"><span data-stat="crown-rush.visites">5&#8239;235</span></td><td class="n"><span data-stat="crown-rush.favoris">90</span></td><td>2 vidéos, 13 captures, code, 4 difficultés, historique</td><td><a href="https://www.roblox.com/games/119534908897135/CROWN-RUSH" target="_blank" rel="noopener">Ouvrir</a></td></tr>
-                            <tr><th scope="row"><a href="jeu-steal-a-wand.html">Steal a Wand</a></th><td class="n">07/10/2026</td><td class="n"><span data-stat="steal-a-wand.visites">360</span></td><td class="n"><span data-stat="steal-a-wand.favoris">5</span></td><td>1 vidéo, 9 visuels, code, 2 difficultés, historique</td><td><a href="https://www.roblox.com/games/92928166589617/steal-a-wand" target="_blank" rel="noopener">Ouvrir</a></td></tr>
-                        </tbody>
-                    </table>
-                </div>
-                <p class="g-note">Chiffres publics relevés sur Roblox le <span data-stat-date>17 décembre 2026</span>. Ils évoluent chaque jour : la page Roblox de chaque jeu fait foi.</p>
-            </div>
-        </div>
-        <div class="g-block">
-            <div class="x-wrap g-split">
-                <h2 class="g-h2">D'un projet au suivant</h2>
-                <div class="g-prose">
-                    <p>Trois projets en dix semaines, chacun construit sur les leçons du précédent.</p>
-                    <dl class="g-rows">
-                        <div><dt>Steal a Wand</dt><dd>Octobre 2026. Apprendre à animer des créatures crédibles, et accepter de refaire toute la direction artistique quand elle manque de personnalité.</dd></div>
-                        <div><dt>Police VS Manifestant</dt><dd>Octobre 2026. Passer à l'échelle : 50 participants, des équipes, des véhicules et une ville entière.</dd></div>
-                        <div><dt>Crown Rush</dt><dd>Novembre 2026. Concentrer l'effort sur une idée simple, soigner l'accueil des joueurs, la stabilité et les mises à jour régulières.</dd></div>
-                    </dl>
-                    <p style="margin-top:26px">Je cherche aujourd'hui à faire grandir ces projets et à progresser au contact de professionnels, de partenaires et de structures qui accompagnent la création de jeux.</p>
-                </div>
-            </div>
-        </div>
-        <div class="g-block">
-            <div class="x-wrap g-end">
-                <h2 class="g-h2">Parler d'un projet</h2>
-                <div class="g-actions">
-                    <a class="btn btn-primary btn-lg" href="contact.html">Me contacter</a>
-                    <a class="btn btn-outline-light btn-lg" href="cv.html">Voir mes CV</a>
-                </div>
-            </div>
-        </div>
+    </section>
     </main>
 
     <!--FOOT-->
@@ -235,17 +162,18 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <h3><i class="fas fa-terminal"></i> Fahel Brik-Kettou</h3>
-                    <p>Développeur web &amp; applicatif · créateur de jeux · IA</p>
+                    <p>Développeur web &amp; applicatif · BTS SIO option SLAM</p>
                 </div>
                 <div class="footer-links">
                     <h4>Navigation</h4>
                     <ul>
                         <li><a href="index.html">Accueil</a></li>
-                        <li><a href="jeux.html">Jeux vidéo</a></li>
+                        <li><a href="bts.html">BTS SIO</a></li>
                         <li><a href="projets.html">Projets</a></li>
-                        <li><a href="experiencePro.html">Expériences</a></li>
-                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="experiencePro.html">Stage</a></li>
                         <li><a href="veille.html">Veille</a></li>
+                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="jeux.html">Projets perso</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
@@ -258,16 +186,15 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Fahel Brik-Kettou - Tous droits réservés</p>
-                <p class="footer-tech">Réalisé en HTML, CSS, JavaScript (Canvas, animations natives) et Bootstrap · conçu avec l'IA (Claude Code) · hébergé sur GitHub Pages</p>
+                <p class="footer-tech">Réalisé en HTML, CSS, JavaScript et Bootstrap · conçu avec l'IA (Claude Code) · hébergé sur GitHub Pages</p>
             </div>
         </div>
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
     <script src="site.js?v=jeux1" defer></script>
-    <script src="jeux.js?v=jeux3" defer></script>
     <script src="chiffres.js?v=2" defer></script>
     <!--/FOOT-->
-    <script src="motion.js?v=4" defer></script>
+    <script src="motion.js?v=5" defer></script>
 </body>
 </html>

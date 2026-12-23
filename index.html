@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Fahel Brik-Kettou, développeur indépendant de jeux vidéo (Crown Rush, Steal a Wand) et développeur web, titulaire du BTS SIO. Alternance recherchée pour septembre 2027.">
+    <meta name="description" content="Fahel Brik-Kettou, développeur web et applicatif, titulaire du BTS SIO option SLAM (juillet 2026). Projets BTS, stage, veille technologique. Alternance recherchée pour une licence en troisième année.">
     <meta name="author" content="Fahel Brik-Kettou">
     <meta name="theme-color" content="#f6f3ec">
     <title>Portfolio - Fahel Brik-Kettou</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta property="og:site_name" content="Portfolio - Fahel Brik-Kettou">
     <meta property="og:title" content="Portfolio - Fahel Brik-Kettou">
-    <meta property="og:description" content="Développeur indépendant de jeux vidéo et développeur web, titulaire du BTS SIO. Crown Rush et Steal a Wand.">
+    <meta property="og:description" content="Développeur web et applicatif, titulaire du BTS SIO option SLAM. Projets BTS, stage, veille et compétences.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://fahel94200.github.io/Portfolio/partage.jpg">
     <meta name="twitter:card" content="summary">
@@ -22,14 +22,14 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="theme.css?v=jeux2">
-    <link rel="stylesheet" href="jeux.css?v=jeux5">
+    <link rel="stylesheet" href="theme.css?v=bts1">
+    <link rel="stylesheet" href="pages.css?v=1">
     <script>document.documentElement.className+=" js";</script>
-    <link rel="stylesheet" href="motion.css?v=6">
-    <script src="motion-nav.js?v=4"></script>
+    <link rel="stylesheet" href="motion.css?v=7">
+    <script src="motion-nav.js?v=5"></script>
     <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*.html"},"eagerness":"moderate"}]}</script>
 </head>
-<body>
+<body class="e-page">
     <!--NAV-->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
@@ -39,12 +39,12 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
-                    <li class="nav-item"><a class="nav-link" href="jeux.html">Jeux vidéo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bts.html">BTS SIO</a></li>
                     <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
-                    <li class="nav-item"><a class="nav-link" href="experiencePro.html">Expériences</a></li>
-                    <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experiencePro.html">Stage</a></li>
                     <li class="nav-item"><a class="nav-link" href="veille.html">Veille</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
+                    <li class="nav-item"><a class="nav-link" href="jeux.html">Projets perso</a></li>
                     <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
                 </ul>
             </div>
@@ -52,220 +52,230 @@
     </nav>
     <!--/NAV-->
 
-    <!-- ================= HERO ================= -->
-    <header class="x-hero">
-        <div class="x-wrap">
-            <div class="x-hero-grid">
+    <!-- ================= EN-TÊTE ================= -->
+    <header class="e-hero">
+        <div class="e-wrap">
+            <div class="e-hero-grid">
                 <div>
-                    <span class="x-status x-fade"><i class="x-dot"></i> Disponible en alternance · septembre 2027</span>
-                    <h1 class="x-title">
-                        <span class="line"><span>Fahel</span></span>
-                        <span class="line"><span class="x-grad">Brik-Kettou</span></span>
-                    </h1>
-                    <p class="x-role x-fade d1">Développeur indépendant de jeux vidéo, développeur web et applicatif.</p>
-                    <p class="x-lead x-fade d2">Je conçois et publie mes propres jeux sur Roblox, dont Crown Rush. Titulaire du BTS SIO depuis juillet 2026, je cherche une alternance pour poursuivre en licence, en troisième année, dans l'IT&nbsp;: développement, réseau et cybersécurité.</p>
-                    <div class="x-cta x-fade d3">
-                        <a href="jeux.html" class="btn btn-primary btn-lg">Voir mes jeux</a>
-                        <a href="cv.html" class="btn btn-outline-light btn-lg">Mes CV</a>
+                    <p class="e-kicker">Disponible en alternance · septembre 2027</p>
+                    <h1 class="e-name"><span class="l"><span>Fahel</span></span><span class="l"><span><em>Brik-Kettou</em></span></span></h1>
+                    <p class="e-role">Développeur web et applicatif, diplômé du BTS SIO option SLAM.</p>
+                    <p class="e-lead">Actuellement titulaire de mon BTS SIO, je cherche une alternance pour poursuivre en licence, en troisième année, dans le monde de l'IT&nbsp;: développement, réseau et cybersécurité.</p>
+                    <div class="e-actions">
+                        <a href="bts.html" class="btn btn-primary btn-lg">Mon BTS SIO</a>
                         <a href="projets.html" class="btn btn-outline-light btn-lg">Projets BTS</a>
+                        <a href="cv.html" class="btn btn-outline-light btn-lg">Mes CV</a>
                     </div>
                 </div>
-                <div class="x-portrait x-fade d2">
-                    <div class="frame"><img src="ppcv.webp" alt="Portrait de Fahel Brik-Kettou" width="900" height="1200"></div>
-                    <div class="x-chip c1"><i class="fas fa-graduation-cap"></i> BTS SIO obtenu · 2026</div>
-                    <div class="x-chip c2"><i class="fas fa-gamepad"></i> 5 jeux publiés</div>
-                    <div class="x-chip c3"><i class="fas fa-robot"></i> IA au quotidien</div>
-                </div>
+                <figure class="e-portrait">
+                    <span class="ph"><img src="ppcv.webp" alt="Portrait de Fahel Brik-Kettou" width="900" height="1200" fetchpriority="high"></span>
+                    <figcaption><span>Ivry-sur-Seine (94)</span><span>BTS SIO SLAM · 2026</span></figcaption>
+                </figure>
             </div>
+            <dl class="e-facts">
+                <div><dt>Diplôme</dt><dd>BTS SIO option SLAM, obtenu en juillet 2026</dd></div>
+                <div><dt>Formation</dt><dd>Lycée polyvalent de Cachan, 2024 – 2026</dd></div>
+                <div><dt>Stages</dt><dd>2 × 6 semaines au Lycée Christophe Colomb</dd></div>
+                <div><dt>Recherche</dt><dd>Alternance, licence en 3<sup>e</sup> année</dd></div>
+            </dl>
         </div>
     </header>
 
-    <!-- ================= BANDEAU TECHNOS ================= -->
-    <div class="x-marquee" aria-hidden="true">
-        <div class="track">
-            <span>PHP</span><span>Laravel</span><span>SQL</span><span>JavaScript</span><span>Python</span><span>C#</span><span>Luau</span><span>Docker</span><span>Git</span><span>Claude Code</span><span>Serveurs MCP</span><span>Agents IA</span><span>Blender</span><span>Roblox Studio</span><span>TCP/IP</span><span>Cybersécurité</span>
-            <span>PHP</span><span>Laravel</span><span>SQL</span><span>JavaScript</span><span>Python</span><span>C#</span><span>Luau</span><span>Docker</span><span>Git</span><span>Claude Code</span><span>Serveurs MCP</span><span>Agents IA</span><span>Blender</span><span>Roblox Studio</span><span>TCP/IP</span><span>Cybersécurité</span>
-        </div>
-    </div>
-
-    <!-- ================= CHIFFRES ================= -->
-    <section class="x-section" id="chiffres" style="padding-bottom:0">
-        <div class="x-wrap">
-            <div class="x-stats" data-reveal>
-                <div class="x-stat"><b data-count="5">5</b><span>jeux publiés sur Roblox</span></div>
-                <div class="x-stat"><b data-stat="total">8&#8239;000+</b><span>visites cumulées sur mes jeux, au <time data-stat-date>17 décembre 2026</time></span></div>
-                <div class="x-stat"><b data-count="5">5</b><span>projets BTS livrés : web, bureau, base de données</span></div>
-                <div class="x-stat"><b data-count="30">30</b><span>postes déployés et mis en réseau pendant mon stage</span></div>
+    <main>
+    <!-- ================= LE BTS EN BREF ================= -->
+    <section class="e-sec" id="bts">
+        <div class="e-wrap">
+            <div class="e-head">
+                <span class="e-num">01</span>
+                <div>
+                    <h2>Deux ans pour apprendre à <em>construire</em> et à <em>sécuriser</em>.</h2>
+                    <p>Le BTS Services Informatiques aux Organisations, option SLAM (Solutions Logicielles et Applications Métiers), forme au développement d'applications. Il couvre aussi le support, le réseau et la cybersécurité.</p>
+                </div>
             </div>
-        </div>
-    </section>
-
-    <div style="height:clamp(60px,9vw,120px)"></div>
-    <!-- ================= JEUX ================= -->
-    <section class="x-section" style="padding-top:0;padding-bottom:0" id="jeux">
-        <div class="x-wrap">
-            <div class="x-head">
-                <h2 class="x-h2">Mes créations vidéoludiques</h2>
-                <p class="x-lead">Des jeux multijoueurs que je mène seul, de l'idée à la publication.</p>
-            </div>
-        </div>
-        <div class="g-wide">
-                <a class="g-feature" href="jeu-crown-rush.html">
-                    <span class="g-shot"><img src="jeux/crown-rush/illustration.webp" srcset="jeux/crown-rush/illustration-800.webp 800w, jeux/crown-rush/illustration.webp 1600w" sizes="94vw" width="1600" height="900" alt="Un joueur se jette vers une couronne dorée au-dessus de la lave" loading="lazy" decoding="async"></span>
-                    <span class="g-feature-body">
-                        <span class="g-feature-name x-title" role="heading" aria-level="3">Crown Rush</span>
-                        <span>
-                            <span class="g-lead" style="display:block">Une course multijoueur où le sol est avalé derrière vous. Huit cartes, des bots, et une seule couronne par manche. C'est mon projet principal.</span>
-                            <span class="g-meta" style="display:block;margin-top:14px !important"><span data-stat="crown-rush.visites">5&#8239;235</span> visites et <span data-stat="crown-rush.favoris">90</span> favoris au <span data-stat-date>17 décembre 2026</span></span>
-                            <span class="g-more">Découvrir Crown Rush</span>
-                        </span>
-                    </span>
-                </a>
-        </div>
-        <div class="x-wrap">
-                <a class="g-card g-solo" href="jeu-steal-a-wand.html">
-                    <span class="g-shot"><img src="jeux/steal-a-wand/illustration.webp" srcset="jeux/steal-a-wand/illustration-800.webp 800w, jeux/steal-a-wand/illustration.webp 1600w" sizes="(max-width: 991px) 94vw, 58vw" width="1600" height="900" alt="Un joueur s'enfuit sur un balai avec une baguette dorée, poursuivi par un dragon de lave en briques" loading="lazy" decoding="async"></span>
-                    <span class="g-solo-text">
-                        <span class="g-solo-name" role="heading" aria-level="3">Steal a Wand</span>
-                        <span class="g-lead" style="display:block">Voler la baguette d'un gardien endormi et s'enfuir avant qu'il n'attrape le voleur. Huit territoires, huit créatures animées.</span>
-                        <span class="g-meta" style="display:block;margin-top:14px !important"><span data-stat="steal-a-wand.visites">360</span> visites au <span data-stat-date>17 décembre 2026</span></span>
-                        <span class="g-more">Voir la fiche</span>
-                    </span>
-                </a>
-                <div class="x-cta" style="margin-top:52px"><a href="jeux.html" class="btn btn-primary btn-lg">Tous mes jeux et ma méthode</a></div>
-        </div>
-    </section>
-
-    <!-- ================= À PROPOS ================= -->
-    <section class="x-section">
-        <div class="x-wrap">
-            <div class="x-head" data-reveal>
-                <span class="x-eyebrow">Profil</span>
-                <h2 class="x-h2">Un développeur qui <span class="x-grad">construit vraiment</span> des choses.</h2>
-                <p class="x-lead">Diplômé du BTS SIO option SLAM, je sais développer une application web de la base de données à l'interface. En parallèle, je crée des jeux vidéo complets : c'est là que j'ai appris à cadrer un projet, à le tester et à le mener jusqu'à la publication.</p>
-            </div>
-            <div class="x-bento">
-                <article class="x-card w7" data-reveal style="--d:0ms">
-                    <div class="x-ico"><i class="fas fa-code"></i></div>
-                    <h3>Développement web &amp; applicatif</h3>
-                    <p>PHP, SQL et Laravel en architecture MVC, interfaces HTML / CSS / JavaScript, applications de bureau en C#. Des projets complets : e-commerce, réservation maritime, portail scolaire.</p>
-                    <div class="x-tags"><span class="x-tag">PHP</span><span class="x-tag">Laravel</span><span class="x-tag">MySQL</span><span class="x-tag">JavaScript</span><span class="x-tag">C#</span><span class="x-tag">Python</span><span class="x-tag">Git</span></div>
-                </article>
-                <article class="x-card w5" data-reveal style="--d:90ms">
-                    <div class="x-ico v"><i class="fas fa-robot"></i></div>
-                    <h3>Intelligence artificielle</h3>
-                    <p>Je travaille chaque jour avec des agents IA : je leur donne un cadre, des outils et des règles, puis je vérifie ce qu'ils produisent.</p>
-                    <a class="x-link" href="jeux.html#ia">Voir ma façon de travailler <i class="fas fa-arrow-right"></i></a>
-                </article>
-                <article class="x-card w5" data-reveal style="--d:0ms">
-                    <div class="x-ico g"><i class="fas fa-network-wired"></i></div>
-                    <h3>Réseau &amp; infrastructure</h3>
-                    <p>Déploiement d'un parc de 30 PC, TCP/IP, VLAN, bases Linux et Windows Server, Docker.</p>
-                </article>
-                <article class="x-card w7" data-reveal style="--d:90ms">
-                    <div class="x-ico p"><i class="fas fa-shield-halved"></i></div>
+            <div class="e-pillars">
+                <div class="e-pillar">
+                    <span class="k">Option SLAM</span>
+                    <h3>Développement</h3>
+                    <p>Concevoir une application, de la base de données à l'écran, puis la livrer.</p>
+                    <ul><li>Modélisation UML et Merise</li><li>PHP et Laravel en MVC, SQL</li><li>Application de bureau en C#</li></ul>
+                </div>
+                <div class="e-pillar">
+                    <span class="k">Tronc commun</span>
+                    <h3>Infrastructure et support</h3>
+                    <p>Installer, relier et maintenir un parc, aider les utilisateurs.</p>
+                    <ul><li>Déploiement d'un parc de 30 PC</li><li>TCP/IP, VLAN, DHCP, DNS</li><li>Linux, Windows Server, Docker</li></ul>
+                </div>
+                <div class="e-pillar">
+                    <span class="k">Bloc 3</span>
                     <h3>Cybersécurité</h3>
-                    <p>Authentification, protection contre les injections SQL, gestion des droits d'accès. Dans mes jeux multijoueurs, les achats, les dégâts et les victoires sont décidés par le serveur pour limiter la triche.</p>
-                    <a class="x-link" href="securite.html">Lire mon dossier sécurité <i class="fas fa-arrow-right"></i></a>
-                </article>
+                    <p>Protéger les données et les accès d'une application.</p>
+                    <ul><li>Authentification, hachage bcrypt</li><li>Protection CSRF, injections SQL</li><li>Contrôle des fichiers envoyés</li></ul>
+                </div>
             </div>
-        </div>
-    </section>
-
-    <!-- ================= IA ================= -->
-    <section class="x-section" style="padding-top:0">
-        <div class="x-wrap">
-            <div class="x-head">
-                <h2 class="x-h2">L'IA m'assiste, <span class="x-grad">je garde la main</span>.</h2>
-                <p class="x-lead">Une part importante de mon code est générée avec des agents IA, à partir de mes consignes. Savoir les cadrer, les outiller et contrôler leur travail fait partie de mes compétences.</p>
-            </div>
-            <div class="g-three" style="margin-top:0">
-                <div><h3 class="g-h3">Je décide</h3><ul><li>Le besoin, les règles et les priorités</li><li>Les choix techniques et créatifs</li></ul></div>
-                <div><h3 class="g-h3">L'IA m'assiste</h3><ul><li>Écrire et corriger du code</li><li>Agir dans mes logiciels grâce aux serveurs MCP</li></ul></div>
-                <div><h3 class="g-h3">Je contrôle</h3><ul><li>Relecture, mesures et essais en jeu</li><li>Rien n'est publié sans mon accord</li></ul></div>
-            </div>
-            <a class="x-link" style="margin-top:34px" href="jeux.html#ia">Ma façon de travailler avec l'IA <i class="fas fa-arrow-right"></i></a>
+            <a class="e-more" href="bts.html">Ce que j'ai appris, compétence par compétence</a>
         </div>
     </section>
 
     <!-- ================= PROJETS BTS ================= -->
-    <section class="x-section" style="padding-top:0">
-        <div class="x-wrap">
-            <div class="x-head" data-reveal>
-                <span class="x-eyebrow">Projets BTS SIO</span>
-                <h2 class="x-h2">Des applications <span class="x-grad">complètes</span>, de la base à l'écran.</h2>
+    <section class="e-sec" id="projets">
+        <div class="e-wrap">
+            <div class="e-head">
+                <span class="e-num">02</span>
+                <div>
+                    <h2>Les projets du BTS, de la <em>maquette</em> à la mise en ligne.</h2>
+                    <p>Cinq projets livrés pendant la formation et en stage&nbsp;: applications web, application de bureau, bases de données.</p>
+                </div>
             </div>
-            <div class="x-bento">
-                <article class="x-card" data-reveal>
-                    <div class="x-ico"><i class="fas fa-ship"></i></div>
-                    <h3>Sicily Lines</h3>
-                    <p>Réservation de traversées maritimes : application de bureau C#, site Laravel, base MySQL de 9 tables, modélisation UML.</p>
-                    <div class="x-tags"><span class="x-tag">C#</span><span class="x-tag">Laravel</span><span class="x-tag">MySQL</span><span class="x-tag">UML</span></div>
-                    <a class="x-link" href="siciles.html">Voir le projet <i class="fas fa-arrow-right"></i></a>
-                </article>
-                <article class="x-card" data-reveal style="--d:90ms">
-                    <div class="x-ico a"><i class="fas fa-building-columns"></i></div>
-                    <h3>Site du BTS CIEL</h3>
-                    <p>Projet de stage : site Laravel sécurisé pour un lycée, déployé avec Docker, avec espace d'administration.</p>
-                    <div class="x-tags"><span class="x-tag">Laravel</span><span class="x-tag">Docker</span><span class="x-tag">Sécurité</span></div>
-                    <a class="x-link" href="experiencePro.html">Voir le projet <i class="fas fa-arrow-right"></i></a>
-                </article>
-                <article class="x-card" data-reveal style="--d:180ms">
-                    <div class="x-ico p"><i class="fas fa-cart-shopping"></i></div>
-                    <h3>E-commerce &amp; GestionEcole</h3>
-                    <p>Boutique en ligne avec panier et commandes, et portail de gestion d'élèves : deux applications Laravel MVC.</p>
-                    <div class="x-tags"><span class="x-tag">PHP</span><span class="x-tag">Laravel</span><span class="x-tag">Bootstrap</span></div>
-                    <a class="x-link" href="projets.html">Tous les projets <i class="fas fa-arrow-right"></i></a>
-                </article>
-            </div>
+            <ol class="e-list">
+                <li><a class="e-row" href="siciles.html" data-img="img/bts/sicily-lines-800.webp">
+                    <span class="thumb"><img src="img/bts/sicily-lines-800.webp" alt="" width="800" height="366" loading="lazy" decoding="async"></span>
+                    <span class="n">01</span><h3>Sicily Lines</h3>
+                    <span class="d">Réservation de traversées maritimes&nbsp;: application C# et site Laravel, base MySQL de 9 tables.</span>
+                    <span class="t">C# · Laravel · 4 mois</span></a></li>
+                <li><a class="e-row" href="experiencePro.html" data-img="img/bts/ciel-cours-800.webp">
+                    <span class="thumb"><img src="img/bts/ciel-cours-800.webp" alt="" width="800" height="346" loading="lazy" decoding="async"></span>
+                    <span class="n">02</span><h3>Site du BTS CIEL</h3>
+                    <span class="d">Projet de stage&nbsp;: un site statique devenu application Laravel, avec espace d'administration sécurisé.</span>
+                    <span class="t">Laravel · Docker · stage</span></a></li>
+                <li><a class="e-row" href="ecole.html" data-img="img/bts/gestion-ecole-800.webp">
+                    <span class="thumb"><img src="img/bts/gestion-ecole-800.webp" alt="" width="800" height="445" loading="lazy" decoding="async"></span>
+                    <span class="n">03</span><h3>GestionEcole</h3>
+                    <span class="d">Portail de gestion des élèves&nbsp;: liste, fiche, ajout, modification, suppression.</span>
+                    <span class="t">Laravel · MVC · 2 mois</span></a></li>
+                <li><a class="e-row" href="maquette.html" data-img="img/bts/maquette-800.webp">
+                    <span class="thumb"><img src="img/bts/maquette-800.webp" alt="" width="800" height="468" loading="lazy" decoding="async"></span>
+                    <span class="n">04</span><h3>Maquette Sicily Lines</h3>
+                    <span class="d">Le prototype de l'interface, validé avant d'écrire la moindre ligne de code.</span>
+                    <span class="t">Uizard · 2 semaines</span></a></li>
+                <li><a class="e-row" href="projets.html#ecommerce">
+                    <span class="n">05</span><h3>Boutique en ligne</h3>
+                    <span class="d">Site e-commerce de bonbons&nbsp;: catalogue, panier, commandes et administration.</span>
+                    <span class="t">Laravel · MVC · 2 mois</span></a></li>
+            </ol>
+            <a class="e-more" href="projets.html">Tous les projets en détail</a>
         </div>
     </section>
 
-    <!-- ================= CV ================= -->
-    <section class="x-section" style="padding-top:0">
-        <div class="x-wrap">
-            <div class="x-head" data-reveal>
-                <span class="x-eyebrow">Curriculum vitæ</span>
-                <h2 class="x-h2">Mes deux CV : un profil <span class="x-grad">polyvalent</span>.</h2>
-                <p class="x-lead">Développement d'un côté, réseaux et cybersécurité de l'autre : je suis à l'aise sur les deux.</p>
+    <!-- ================= STAGE ================= -->
+    <section class="e-sec" id="stage">
+        <div class="e-wrap">
+            <div class="e-head">
+                <span class="e-num">03</span>
+                <div>
+                    <h2>En stage, un vrai site pour de <em>vrais utilisateurs</em>.</h2>
+                </div>
             </div>
-            <div class="x-bento">
-                <article class="x-card w6" data-reveal="left">
-                    <div class="x-ico"><i class="fas fa-code"></i></div>
-                    <h3>CV Développement &amp; cybersécurité</h3>
-                    <p>Développeur web &amp; applicatif : PHP, Laravel, SQL, JavaScript, Python, C#, cybersécurité, jeux vidéo et IA.</p>
-                    <div class="x-cta x-row" style="margin-top:22px">
-                        <a class="btn btn-primary" href="cvDeveloppement.pdf" target="_blank" rel="noopener"><i class="fas fa-eye"></i> Ouvrir</a>
-                        <a class="btn btn-outline-light" href="cvDeveloppement.pdf" download="CV_Fahel_Brik-Kettou_Developpement.pdf"><i class="fas fa-download"></i> Télécharger</a>
+            <div class="e-split">
+                <figure class="e-media"><img src="img/bts/ciel-accueil.webp" srcset="img/bts/ciel-accueil-800.webp 800w, img/bts/ciel-accueil.webp 1005w" sizes="(max-width: 991px) 92vw, 55vw" width="1005" height="491" alt="Page d'accueil du portail BTS CIEL réalisé en stage" loading="lazy" decoding="async"></figure>
+                <div>
+                    <span class="where">Lycée Christophe Colomb, Sucy-en-Brie · 2 stages de 6 semaines</span>
+                    <h3>Refaire le site du BTS CIEL, et le protéger.</h3>
+                    <p>Le site de la section était fait de pages HTML figées. Je l'ai transformé en application Laravel que les enseignants mettent à jour eux-mêmes.</p>
+                    <ul>
+                        <li>Plus de 35 pages migrées vers Laravel et Blade</li>
+                        <li>Tableau de bord&nbsp;: actualités, fichiers de cours, comptes administrateurs</li>
+                        <li>Sécurité&nbsp;: bcrypt, CSRF, session limitée à 10 minutes, 6 contrôles sur l'envoi de fichiers</li>
+                        <li>Déploiement avec Docker&nbsp;: PHP 8.3, Apache, MySQL 8.0</li>
+                        <li>Autre mission&nbsp;: déploiement d'un parc de 30 PC et support aux utilisateurs</li>
+                    </ul>
+                    <div class="e-links">
+                        <a class="e-more" href="experiencePro.html">Le projet de stage</a>
+                        <a class="e-more" href="securite.html">Le dossier sécurité</a>
                     </div>
-                </article>
-                <article class="x-card w6" data-reveal="right">
-                    <div class="x-ico g"><i class="fas fa-network-wired"></i></div>
-                    <h3>CV Réseaux &amp; cybersécurité</h3>
-                    <p>Technicien systèmes &amp; réseaux : TCP/IP, VLAN, déploiement de parc, cybersécurité, scripts et IA.</p>
-                    <div class="x-cta x-row" style="margin-top:22px">
-                        <a class="btn btn-primary" href="cvReseau.pdf" target="_blank" rel="noopener"><i class="fas fa-eye"></i> Ouvrir</a>
-                        <a class="btn btn-outline-light" href="cvReseau.pdf" download="CV_Fahel_Brik-Kettou_Reseaux.pdf"><i class="fas fa-download"></i> Télécharger</a>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ================= CTA ================= -->
-    <section class="x-section" style="padding-top:0;padding-bottom:20px">
-        <div class="x-wrap">
-            <div class="x-final" data-reveal="zoom">
-                <span class="x-eyebrow"><i class="x-dot"></i> Alternance · septembre 2027</span>
-                <h2>Travaillons <span class="x-grad">ensemble</span>.</h2>
-                <p class="x-lead" style="max-width:600px;margin-inline:auto">Licence en troisième année, rythme 2 semaines école / 2 semaines entreprise, Île-de-France. Développement, réseau ou cybersécurité.</p>
-                <div class="x-cta" style="margin-top:30px">
-                    <a href="contact.html" class="btn btn-primary btn-lg" data-magnet><i class="fas fa-paper-plane"></i> Me contacter</a>
-                    <a href="mailto:f.brik94200@gmail.com" class="btn btn-outline-light btn-lg" data-magnet><i class="fas fa-envelope"></i> f.brik94200@gmail.com</a>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- ================= VEILLE ================= -->
+    <section class="e-sec" id="veille">
+        <div class="e-wrap">
+            <div class="e-head">
+                <span class="e-num">04</span>
+                <div>
+                    <h2>Veille&nbsp;: l'IA au service de la <em>prévention des blessures</em> sportives.</h2>
+                    <p>Six mois de veille technologique, de la simple curiosité jusqu'aux publications scientifiques.</p>
+                </div>
+            </div>
+            <div class="e-steps">
+                <div><span class="w">Août 2025</span><h3>Explorer</h3><p>YouTube, X, Reddit et ChatGPT pour comprendre le sujet. Chaque information est vérifiée par une seconde source.</p></div>
+                <div><span class="w">Septembre – octobre 2025</span><h3>Structurer</h3><p>Google Alertes et Feedly pour recevoir les nouveaux articles sans rien chercher à la main.</p></div>
+                <div><span class="w">Novembre 2025 – février 2026</span><h3>Approfondir</h3><p>PubMed, MDPI et Nature&nbsp;: des études relues par des chercheurs, dont une revue de 73 études.</p></div>
+            </div>
+            <div class="e-links" style="margin-top:34px">
+                <a class="e-more" href="veille.html">Lire ma veille</a>
+                <a class="e-more" href="derouler.html">Comment je l'ai menée</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= COMPÉTENCES ================= -->
+    <section class="e-sec" id="competences">
+        <div class="e-wrap">
+            <div class="e-head">
+                <span class="e-num">05</span>
+                <div>
+                    <h2>Ce que je sais <em>faire</em>.</h2>
+                </div>
+            </div>
+            <dl class="e-skills">
+                <div><dt>Développement</dt><dd>PHP, Laravel (MVC), C# Windows Forms, JavaScript, Python, HTML et CSS, Bootstrap</dd></div>
+                <div><dt>Données</dt><dd>MySQL, requêtes SQL, modélisation Merise et UML</dd></div>
+                <div><dt>Infrastructure</dt><dd>TCP/IP, VLAN, DHCP, DNS, Linux, Windows Server, Docker, déploiement de parc</dd></div>
+                <div><dt>Cybersécurité</dt><dd>Authentification, hachage des mots de passe, CSRF, injections SQL, contrôle des fichiers envoyés, droits d'accès</dd></div>
+                <div><dt>Méthode et outils</dt><dd>Git et GitHub, Visual Studio, WinDesign, Uizard, agents IA (Claude Code)</dd></div>
+            </dl>
+            <div class="e-certs">
+                <a href="certification.html"><span class="ph"><img src="img/bts/cert-python-800.webp" alt="" width="800" height="566" loading="lazy" decoding="async"></span>Apprenez les bases du langage Python</a>
+                <a href="certification.html"><span class="ph"><img src="img/bts/cert-git-800.webp" alt="" width="800" height="566" loading="lazy" decoding="async"></span>Gérez du code avec Git et GitHub</a>
+                <a href="certification.html"><span class="ph"><img src="img/bts/cert-dev-800.webp" alt="" width="800" height="566" loading="lazy" decoding="async"></span>Découvrez les métiers du développeur</a>
+                <a href="certification.html"><span class="ph"><img src="img/bts/cert-tech-800.webp" alt="" width="800" height="566" loading="lazy" decoding="async"></span>Découvrez le métier de technicien informatique</a>
+            </div>
+            <p style="margin:16px 0 0;color:#5f636a;font-size:.9rem">Certifications OpenClassrooms, obtenues en 2025.</p>
+        </div>
+    </section>
+
+    <!-- ================= EN DEHORS DES COURS ================= -->
+    <section class="e-sec" id="perso">
+        <div class="e-wrap">
+            <div class="e-head">
+                <span class="e-num">06</span>
+                <div>
+                    <h2>En dehors des cours, ce que mes jeux m'ont <em>appris</em>.</h2>
+                    <p>Depuis 2026, je crée seul des jeux multijoueurs sur Roblox, en Luau. Ils m'ont fait pratiquer ce que le BTS m'a enseigné, sur un projet utilisé par de vrais joueurs.</p>
+                </div>
+            </div>
+            <div class="e-aside">
+                <ol>
+                    <li><span><b>Penser client et serveur.</b> Le serveur décide (achats, dégâts, victoires), l'écran du joueur ne fait qu'afficher.</span></li>
+                    <li><span><b>Ne jamais faire confiance au client.</b> Chaque demande est vérifiée côté serveur, pour limiter la triche.</span></li>
+                    <li><span><b>Protéger les données.</b> Des sauvegardes de joueurs fiables, même si le serveur s'arrête.</span></li>
+                </ol>
+                <ol start="4" style="counter-reset:a 3">
+                    <li><span><b>Tester sur chaque appareil.</b> Ordinateur, téléphone, tablette et manette, avant chaque mise en ligne.</span></li>
+                    <li><span><b>Aller jusqu'au bout.</b> Publier, lire les retours, corriger, mettre à jour.</span></li>
+                    <li><span><b>Travailler avec l'IA en gardant la main.</b> Je cadre, je relis, je teste, je décide.</span></li>
+                </ol>
+            </div>
+            <a class="e-more" href="jeux.html">Mes projets personnels</a>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="e-sec" id="contact">
+        <div class="e-wrap e-end">
+            <h2>Une alternance pour <em>septembre&nbsp;2027</em>.</h2>
+            <div>
+                <p>Licence en troisième année, rythme 2 semaines école / 2 semaines entreprise, en Île-de-France. Développement, réseau ou cybersécurité.</p>
+                <a class="e-mail" href="mailto:f.brik94200@gmail.com">f.brik94200@gmail.com</a>
+                <div class="e-actions" style="margin-top:0">
+                    <a href="contact.html" class="btn btn-primary btn-lg">Me contacter</a>
+                    <a href="cv.html" class="btn btn-outline-light btn-lg">Mes deux CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
 
     <!--FOOT-->
     <footer class="footer">
@@ -273,17 +283,18 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <h3><i class="fas fa-terminal"></i> Fahel Brik-Kettou</h3>
-                    <p>Développeur web &amp; applicatif · créateur de jeux · IA</p>
+                    <p>Développeur web &amp; applicatif · BTS SIO option SLAM</p>
                 </div>
                 <div class="footer-links">
                     <h4>Navigation</h4>
                     <ul>
                         <li><a href="index.html">Accueil</a></li>
-                        <li><a href="jeux.html">Jeux vidéo</a></li>
+                        <li><a href="bts.html">BTS SIO</a></li>
                         <li><a href="projets.html">Projets</a></li>
-                        <li><a href="experiencePro.html">Expériences</a></li>
-                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="experiencePro.html">Stage</a></li>
                         <li><a href="veille.html">Veille</a></li>
+                        <li><a href="cv.html">CV</a></li>
+                        <li><a href="jeux.html">Projets perso</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
@@ -296,15 +307,14 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Fahel Brik-Kettou - Tous droits réservés</p>
-                <p class="footer-tech">Réalisé en HTML, CSS, JavaScript (Canvas, animations natives) et Bootstrap · conçu avec l'IA (Claude Code) · hébergé sur GitHub Pages</p>
+                <p class="footer-tech">Réalisé en HTML, CSS, JavaScript et Bootstrap · conçu avec l'IA (Claude Code) · hébergé sur GitHub Pages</p>
             </div>
         </div>
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
     <script src="site.js?v=jeux1" defer></script>
-    <script src="chiffres.js?v=2" defer></script>
     <!--/FOOT-->
-    <script src="motion.js?v=4" defer></script>
+    <script src="motion.js?v=5" defer></script>
 </body>
 </html>

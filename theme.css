@@ -735,7 +735,7 @@ img.capped { background: transparent !important; }
    ===================================================================== */
 :root {
     --paper: #f6f3ec; --bg: #f6f3ec; --bg-2: #efebe1; --surface: #fbf9f4; --surface-2: #f1ede3;
-    --ink: #17191c; --text: #17191c; --soft: #50545b; --muted: #50545b; --dim: #6b6f76;
+    --ink: #17191c; --text: #17191c; --soft: #50545b; --muted: #50545b; --dim: #5f636a;
     --line: #dcd6c8; --line-strong: #c4bdac;
     --accent: #1f4d3a; --accent-ink: #f6f3ec;
     --cyan: #1f4d3a; --violet: #1f4d3a; --pink: #1f4d3a; --amber: #1f4d3a; --green: #1f4d3a;

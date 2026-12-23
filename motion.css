@@ -18,25 +18,25 @@
 /* Le menu reste en place, l'onglet actif glisse vers sa nouvelle position */
 .vt .navbar > .container { view-transition-name: barre; }
 .vt .navbar .nav-link.active { view-transition-name: onglet; }
-.vt::view-transition-group(barre), .vt::view-transition-group(onglet) { animation-duration: 0.72s; animation-timing-function: var(--m-io); }
+.vt::view-transition-group(barre), .vt::view-transition-group(onglet) { animation-duration: 0.66s; animation-timing-function: var(--m-io); }
 .vt::view-transition-group(barre) { z-index: 20; overflow: clip; }
 .vt::view-transition-group(onglet) { z-index: 21; }
 .vt::view-transition-old(barre), .vt::view-transition-new(barre) { animation-duration: 0.3s; width: 100%; height: auto; }
 .vt::view-transition-old(onglet), .vt::view-transition-new(onglet) { animation-duration: 0.4s; height: 100%; }
 
-/* Les feuilles : l'ancienne part, une bande sapin passe, la nouvelle arrive */
-.vt::view-transition { background: var(--m-sapin); }
+/* Les feuilles : la nouvelle page se pose sur l'ancienne, qui recule et s'assombrit */
+.vt::view-transition { background: var(--m-encre); }
 .vt::view-transition-group(root) { animation: none; }
 .vt::view-transition-image-pair(root) { isolation: auto; }
-.vt::view-transition-old(root), .vt::view-transition-new(root) { mix-blend-mode: normal; animation-duration: 0.78s; animation-timing-function: var(--m-io); animation-fill-mode: both; }
-.vt-avant::view-transition-old(root) { animation-name: m-sort-gauche; }
-.vt-avant::view-transition-new(root) { animation-name: m-entre-droite; }
-.vt-arriere::view-transition-old(root) { animation-name: m-sort-droite; }
-.vt-arriere::view-transition-new(root) { animation-name: m-entre-gauche; }
-@keyframes m-sort-gauche { to { transform: translateX(-100%); } }
-@keyframes m-sort-droite { to { transform: translateX(100%); } }
-@keyframes m-entre-droite { 0%, 12% { transform: translateX(100%); } 100% { transform: none; } }
-@keyframes m-entre-gauche { 0%, 12% { transform: translateX(-100%); } 100% { transform: none; } }
+.vt::view-transition-old(root), .vt::view-transition-new(root) { mix-blend-mode: normal; animation-duration: 0.66s; animation-timing-function: cubic-bezier(0.7, 0, 0.16, 1); animation-fill-mode: both; }
+.vt-avant::view-transition-old(root) { animation-name: m-recule-gauche; }
+.vt-avant::view-transition-new(root) { animation-name: m-couvre-droite; box-shadow: -24px 0 60px rgba(0, 0, 0, 0.22); }
+.vt-arriere::view-transition-old(root) { animation-name: m-part-droite; z-index: 2; box-shadow: -24px 0 60px rgba(0, 0, 0, 0.22); }
+.vt-arriere::view-transition-new(root) { animation-name: m-revient-gauche; }
+@keyframes m-recule-gauche { to { transform: translateX(-24%); opacity: 0.45; } }
+@keyframes m-couvre-droite { from { transform: translateX(100%); } }
+@keyframes m-part-droite { 70% { box-shadow: -24px 0 60px rgba(0, 0, 0, 0.18); } to { transform: translateX(100%); box-shadow: -24px 0 60px rgba(0, 0, 0, 0); } }
+@keyframes m-revient-gauche { from { transform: translateX(-24%); opacity: 0.45; } }
 
 /* Carte de jeu <-> fiche : l'image s'agrandit jusqu'à devenir la bannière */
 .vt-jeu::view-transition { background: var(--m-papier); }
@@ -123,7 +123,7 @@ a.x-link:hover, a.social-btn:hover { background: transparent !important; }
 }
 
 /* ---------- 5. Apparitions (posées par motion.js, seulement sous l'écran) ---------- */
-.m-r { opacity: 0; translate: 0 34px; transition: opacity 0.8s var(--m-out), translate 1s var(--m-out); transition-delay: calc(var(--n, 0) * 70ms); }
+.m-r { opacity: 0; translate: 0 26px; transition: opacity 0.9s var(--m-out), translate 1.1s var(--m-out); transition-delay: calc(var(--n, 0) * 70ms); }
 .m-r.m-in { opacity: 1; translate: none; }
 /* Titres : ils montent derrière leur ligne */
 .m-t { clip-path: inset(-12% -4% 112% -4%); translate: 0 60%; transition: clip-path 1s var(--m-out), translate 1s var(--m-out); }
@@ -159,13 +159,50 @@ a.x-link:hover, a.social-btn:hover { background: transparent !important; }
 .x-card .x-ico { transition: background 0.4s, color 0.4s, rotate 0.6s var(--m-out) !important; }
 .x-card:hover .x-ico { background: var(--m-encre) !important; border-color: var(--m-encre) !important; rotate: -6deg; }
 .x-card:hover .x-ico i { color: var(--m-papier) !important; }
+
+/* ---------- 7. Pages principales (accueil, BTS, projets) ---------- */
+/* Le nom monte derrière sa ligne, le reste suit */
+.e-name .l { display: block; overflow: clip; overflow-clip-margin: 0.08em; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.e-name .l > span { display: block; animation: e-monte 1.15s var(--m-out) both; }
+.e-name .l + .l > span { animation-delay: 0.08s; }
+@keyframes e-monte { from { translate: 0 110%; } }
+.e-hero :is(.e-kicker, .e-role, .e-lead, .e-actions) { animation: e-leve 1s var(--m-out) both; }
+.e-hero .e-role { animation-delay: 0.22s; } .e-hero .e-lead { animation-delay: 0.3s; } .e-hero .e-actions { animation-delay: 0.38s; }
+@keyframes e-leve { from { opacity: 0; translate: 0 18px; } }
+.e-portrait .ph { animation: e-rideau 1.3s cubic-bezier(0.5, 0, 0.1, 1) 0.12s both; }
+.e-portrait img { animation: e-zoom 1.9s var(--m-out) 0.12s both; }
+.e-portrait figcaption { animation: e-leve 0.9s var(--m-out) 0.7s both; }
+@keyframes e-rideau { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes e-zoom { from { scale: 1.2; } }
+.e-facts { border-top-color: transparent; background: linear-gradient(var(--m-encre), var(--m-encre)) 0 0 / 100% 1px no-repeat; animation: e-trait 1.3s var(--m-io) 0.45s both; }
+@keyframes e-trait { from { background-size: 0 1px; } }
+.e-facts div { animation: e-leve 0.9s var(--m-out) both; }
+.e-facts div:nth-child(1) { animation-delay: 0.6s; } .e-facts div:nth-child(2) { animation-delay: 0.68s; } .e-facts div:nth-child(3) { animation-delay: 0.76s; } .e-facts div:nth-child(4) { animation-delay: 0.84s; }
+/* Arrivée par une autre page : on attend que la feuille soit posée */
+.arrive :is(.e-name .l > span, .e-hero .e-kicker, .e-hero .e-role, .e-hero .e-lead, .e-hero .e-actions, .e-portrait .ph, .e-portrait img, .e-portrait figcaption, .e-facts, .e-facts div) { animation-delay: calc(var(--e-d, 0s) + 0.32s); }
+.e-name .l + .l > span { --e-d: 0.08s; } .e-hero .e-role { --e-d: 0.22s; } .e-hero .e-lead { --e-d: 0.3s; } .e-hero .e-actions { --e-d: 0.38s; }
+.e-portrait .ph, .e-portrait img { --e-d: 0.12s; } .e-portrait figcaption { --e-d: 0.7s; } .e-facts { --e-d: 0.45s; }
+.e-facts div:nth-child(1) { --e-d: 0.6s; } .e-facts div:nth-child(2) { --e-d: 0.68s; } .e-facts div:nth-child(3) { --e-d: 0.76s; } .e-facts div:nth-child(4) { --e-d: 0.84s; }
+/* Retour en arrière : la page est déjà là, sous celle qui s'en va */
+.retour :is(.e-name .l > span, .e-hero .e-kicker, .e-hero .e-role, .e-hero .e-lead, .e-hero .e-actions, .e-portrait .ph, .e-portrait img, .e-portrait figcaption, .e-facts, .e-facts div) { animation: none; }
+/* Lignes de la liste de projets : le titre glisse au survol, la ligne garde sa couleur douce */
+.e-row.m-l { transition: background-size 1.1s var(--m-io), color 0.3s; }
+.e-row.m-l > h3 { transition: opacity 0.7s ease, translate 0.9s var(--m-out), transform 0.55s var(--m-out), color 0.3s; transition-delay: calc(var(--n, 0) * 70ms + 120ms), calc(var(--n, 0) * 70ms + 120ms), 0s, 0s; }
+/* Grandes images : elles s'ouvrent quand on descend vers elles */
+@supports (animation-timeline: view()) {
+    .e-proj .e-media { animation: e-flotte linear both; animation-timeline: view(); animation-range: cover 0% cover 100%; }
+    @keyframes e-flotte { from { translate: 0 44px; } to { translate: 0 -44px; } }
+}
 }
 
 /* Impression et PDF : tout est visible */
 @media print {
-    .m-r, .m-t, .m-i, .m-l > *, .m-i img { opacity: 1 !important; clip-path: none !important; translate: none !important; scale: none !important; }
+    .m-r, .m-t, .m-i, .m-l, .m-l > *, .m-i img { opacity: 1 !important; clip-path: none !important; translate: none !important; scale: none !important; transition: none !important; }
+    .m-l { background-size: 100% 1px !important; }
     .g-feature .g-shot { animation: none !important; clip-path: none !important; }
+    .e-name .l > span, .e-hero *, .e-portrait *, .e-facts, .e-facts div, .e-media, .e-media img { animation: none !important; clip-path: none !important; translate: none !important; scale: none !important; opacity: 1 !important; }
+    .e-preview { display: none !important; }
 }
 
 /* Sans survol possible (téléphone) : pas d'étiquette */
-@media (hover: none) { .m-cursor { display: none; } }
+@media (hover: none) { .m-cursor, .e-preview { display: none; } }
