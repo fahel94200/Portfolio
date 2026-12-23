@@ -82,3 +82,8 @@ a { color: inherit; text-decoration: none; }
 .chips span, .tags span { border-radius: 1mm; }
 .box { border-radius: 1.4mm; }
 .photo img { border-color: #17191c; }
+
+/* Version centrée sur le BTS : un peu plus d'air entre les parties */
+.main h2 { margin: 4.6mm 0 2.2mm; }
+.item { margin-bottom: 2.7mm; }
+.item li { margin: .45mm 0; }
