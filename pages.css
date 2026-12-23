@@ -235,3 +235,7 @@
     .e-hero-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr); }
     .e-portrait { order: 0; max-width: none; }
 }
+
+/* Projets perso : le jeu en cours, sous les deux cartes */
+.e-now { margin-top: clamp(44px, 6vw, 72px); align-items: center; }
+.e-now > .e-media { position: relative; top: 0; }
